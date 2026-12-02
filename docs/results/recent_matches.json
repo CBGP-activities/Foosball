@@ -1,65 +1,5 @@
 [
   {
-    "date": "2026-11-25 00:00:00",
-    "team_red": [
-      "Lily",
-      "BenjaminC"
-    ],
-    "team_blue": [
-      "Roland",
-      "Jules"
-    ],
-    "winner": "red"
-  },
-  {
-    "date": "2026-11-25 00:00:00",
-    "team_red": [
-      "Lily",
-      "BenjaminC"
-    ],
-    "team_blue": [
-      "EmmanuelP",
-      "Roland"
-    ],
-    "winner": "red"
-  },
-  {
-    "date": "2026-11-26 00:00:00",
-    "team_red": [
-      "Rémi",
-      "BenjaminZ"
-    ],
-    "team_blue": [
-      "Joris",
-      "Roland"
-    ],
-    "winner": "red"
-  },
-  {
-    "date": "2026-11-26 00:00:00",
-    "team_red": [
-      "Roland",
-      "Rémi"
-    ],
-    "team_blue": [
-      "BenjaminZ",
-      "Justin"
-    ],
-    "winner": "red"
-  },
-  {
-    "date": "2026-11-26 00:00:00",
-    "team_red": [
-      "Rémi",
-      "Justin"
-    ],
-    "team_blue": [
-      "BenjaminC",
-      "Roland"
-    ],
-    "winner": "blue"
-  },
-  {
     "date": "2026-11-26 00:00:00",
     "team_red": [
       "Julia",
@@ -238,5 +178,65 @@
       "BenjaminC"
     ],
     "winner": "blue"
+  },
+  {
+    "date": "2026-12-01 00:00:00",
+    "team_red": [
+      "Justin",
+      "BenjaminC"
+    ],
+    "team_blue": [
+      "PabloR",
+      "Joris"
+    ],
+    "winner": "red"
+  },
+  {
+    "date": "2026-12-01 00:00:00",
+    "team_red": [
+      "ThéoM",
+      "Jules"
+    ],
+    "team_blue": [
+      "Loïc",
+      "Lily"
+    ],
+    "winner": "blue"
+  },
+  {
+    "date": "2026-12-01 00:00:00",
+    "team_red": [
+      "BenjaminC",
+      "Joris"
+    ],
+    "team_blue": [
+      "PabloR",
+      "EmmanuelP"
+    ],
+    "winner": "blue"
+  },
+  {
+    "date": "2026-12-01 00:00:00",
+    "team_red": [
+      "Lily",
+      "Justin"
+    ],
+    "team_blue": [
+      "Loïc",
+      "ThéoM"
+    ],
+    "winner": "red"
+  },
+  {
+    "date": "2026-12-01 00:00:00",
+    "team_red": [
+      "Lily",
+      "Loïc"
+    ],
+    "team_blue": [
+      "ThéoM",
+      "Joris"
+    ],
+    "winner": "red"
   }
 ]

@@ -3,18 +3,6 @@
     "date": "2026-11-26 00:00:00",
     "team_red": [
       "Rémi",
-      "Jules"
-    ],
-    "team_blue": [
-      "ManonV",
-      "Paul"
-    ],
-    "winner": "red"
-  },
-  {
-    "date": "2026-11-26 00:00:00",
-    "team_red": [
-      "Rémi",
       "Paul"
     ],
     "team_blue": [
@@ -236,6 +224,18 @@
     "team_blue": [
       "PabloR",
       "Loïc"
+    ],
+    "winner": "red"
+  },
+  {
+    "date": "2026-12-02 00:00:00",
+    "team_red": [
+      "Lily",
+      "ThéoM"
+    ],
+    "team_blue": [
+      "Jules",
+      "Joris"
     ],
     "winner": "red"
   }

@@ -1,101 +1,5 @@
 [
   {
-    "date": "2026-11-30 00:00:00",
-    "team_red": [
-      "Paul",
-      "ThéoM"
-    ],
-    "team_blue": [
-      "PabloR",
-      "Moana"
-    ],
-    "winner": "red"
-  },
-  {
-    "date": "2026-11-30 00:00:00",
-    "team_red": [
-      "ManonV",
-      "BenjaminC"
-    ],
-    "team_blue": [
-      "PabloR",
-      "Justin"
-    ],
-    "winner": "red"
-  },
-  {
-    "date": "2026-11-30 00:00:00",
-    "team_red": [
-      "Paul",
-      "Justin"
-    ],
-    "team_blue": [
-      "Moana",
-      "BenjaminC"
-    ],
-    "winner": "blue"
-  },
-  {
-    "date": "2026-12-01 00:00:00",
-    "team_red": [
-      "Justin",
-      "BenjaminC"
-    ],
-    "team_blue": [
-      "PabloR",
-      "Joris"
-    ],
-    "winner": "red"
-  },
-  {
-    "date": "2026-12-01 00:00:00",
-    "team_red": [
-      "ThéoM",
-      "Jules"
-    ],
-    "team_blue": [
-      "Loïc",
-      "Lily"
-    ],
-    "winner": "blue"
-  },
-  {
-    "date": "2026-12-01 00:00:00",
-    "team_red": [
-      "BenjaminC",
-      "Joris"
-    ],
-    "team_blue": [
-      "PabloR",
-      "EmmanuelP"
-    ],
-    "winner": "blue"
-  },
-  {
-    "date": "2026-12-01 00:00:00",
-    "team_red": [
-      "Lily",
-      "Justin"
-    ],
-    "team_blue": [
-      "Loïc",
-      "ThéoM"
-    ],
-    "winner": "red"
-  },
-  {
-    "date": "2026-12-01 00:00:00",
-    "team_red": [
-      "Lily",
-      "Loïc"
-    ],
-    "team_blue": [
-      "ThéoM",
-      "Joris"
-    ],
-    "winner": "red"
-  },
-  {
     "date": "2026-12-02 00:00:00",
     "team_red": [
       "Paul",
@@ -236,6 +140,102 @@
     "team_blue": [
       "Armelle",
       "ThéoM"
+    ],
+    "winner": "blue"
+  },
+  {
+    "date": "2026-12-04 00:00:00",
+    "team_red": [
+      "Paul",
+      "Lilou"
+    ],
+    "team_blue": [
+      "ThéoM",
+      "BenjaminZ"
+    ],
+    "winner": "blue"
+  },
+  {
+    "date": "2026-12-04 00:00:00",
+    "team_red": [
+      "Lilou",
+      "PabloR"
+    ],
+    "team_blue": [
+      "Jules",
+      "Moana"
+    ],
+    "winner": "red"
+  },
+  {
+    "date": "2026-12-04 00:00:00",
+    "team_red": [
+      "Lilou",
+      "ManonV"
+    ],
+    "team_blue": [
+      "Loïc",
+      "ThéoM"
+    ],
+    "winner": "red"
+  },
+  {
+    "date": "2026-12-04 00:00:00",
+    "team_red": [
+      "BenjaminC",
+      "Joris"
+    ],
+    "team_blue": [
+      "EmmanuelP",
+      "Justin"
+    ],
+    "winner": "red"
+  },
+  {
+    "date": "2026-12-04 00:00:00",
+    "team_red": [
+      "Jules",
+      "Paul"
+    ],
+    "team_blue": [
+      "PabloR",
+      "Moana"
+    ],
+    "winner": "red"
+  },
+  {
+    "date": "2026-12-04 00:00:00",
+    "team_red": [
+      "Jules",
+      "Lilou"
+    ],
+    "team_blue": [
+      "Paul",
+      "Joris"
+    ],
+    "winner": "red"
+  },
+  {
+    "date": "2026-12-04 00:00:00",
+    "team_red": [
+      "Paul",
+      "Jules"
+    ],
+    "team_blue": [
+      "Lily",
+      "Joris"
+    ],
+    "winner": "blue"
+  },
+  {
+    "date": "2026-12-04 00:00:00",
+    "team_red": [
+      "Lilou",
+      "Joris"
+    ],
+    "team_blue": [
+      "Lily",
+      "Paul"
     ],
     "winner": "blue"
   }

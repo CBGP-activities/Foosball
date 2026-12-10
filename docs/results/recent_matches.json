@@ -1,65 +1,5 @@
 [
   {
-    "date": "2026-12-04 00:00:00",
-    "team_red": [
-      "BenjaminC",
-      "Joris"
-    ],
-    "team_blue": [
-      "EmmanuelP",
-      "Justin"
-    ],
-    "winner": "red"
-  },
-  {
-    "date": "2026-12-04 00:00:00",
-    "team_red": [
-      "Jules",
-      "Paul"
-    ],
-    "team_blue": [
-      "PabloR",
-      "Moana"
-    ],
-    "winner": "red"
-  },
-  {
-    "date": "2026-12-04 00:00:00",
-    "team_red": [
-      "Jules",
-      "Lilou"
-    ],
-    "team_blue": [
-      "Paul",
-      "Joris"
-    ],
-    "winner": "red"
-  },
-  {
-    "date": "2026-12-04 00:00:00",
-    "team_red": [
-      "Paul",
-      "Jules"
-    ],
-    "team_blue": [
-      "Lily",
-      "Joris"
-    ],
-    "winner": "blue"
-  },
-  {
-    "date": "2026-12-04 00:00:00",
-    "team_red": [
-      "Lilou",
-      "Joris"
-    ],
-    "team_blue": [
-      "Lily",
-      "Paul"
-    ],
-    "winner": "blue"
-  },
-  {
     "date": "2026-12-07 00:00:00",
     "team_red": [
       "BenjaminZ",
@@ -236,6 +176,66 @@
     "team_blue": [
       "Lily",
       "EmmanuelP"
+    ],
+    "winner": "blue"
+  },
+  {
+    "date": "2026-12-09 00:00:00",
+    "team_red": [
+      "BenjaminC",
+      "PabloR"
+    ],
+    "team_blue": [
+      "ThéoM",
+      "Moana"
+    ],
+    "winner": "red"
+  },
+  {
+    "date": "2026-12-09 00:00:00",
+    "team_red": [
+      "BenjaminC",
+      "Lilou"
+    ],
+    "team_blue": [
+      "Julia",
+      "Roland"
+    ],
+    "winner": "red"
+  },
+  {
+    "date": "2026-12-09 00:00:00",
+    "team_red": [
+      "BenjaminC",
+      "Lilou"
+    ],
+    "team_blue": [
+      "Roland",
+      "BenjaminZ"
+    ],
+    "winner": "blue"
+  },
+  {
+    "date": "2026-12-09 00:00:00",
+    "team_red": [
+      "Jules",
+      "ThéoM"
+    ],
+    "team_blue": [
+      "Justin",
+      "BenjaminC"
+    ],
+    "winner": "red"
+  },
+  {
+    "date": "2026-12-09 00:00:00",
+    "team_red": [
+      "Justin",
+      "BenjaminC"
+    ],
+    "team_blue": [
+      "Jules",
+      "ThéoM"
     ],
     "winner": "blue"
   }

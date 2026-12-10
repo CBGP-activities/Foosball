@@ -9,7 +9,7 @@
       "score": 12.919065174311609,
       "first_match": "2026-01-26",
       "last_match": "2026-11-24",
-      "days_since_last_match": 14,
+      "days_since_last_match": 15,
       "winrate_all_time": 0.2549019607843137,
       "winrate_last_30_days": 0.0,
       "worst_enemy": "ThéoM (9/9 100.0%)",
@@ -4548,6 +4548,26 @@
       {
         "date": "2026-12-08",
         "score": 12.919065174311609
+      },
+      {
+        "date": "2026-12-09",
+        "score": 12.919065174311609
+      },
+      {
+        "date": "2026-12-09",
+        "score": 12.919065174311609
+      },
+      {
+        "date": "2026-12-09",
+        "score": 12.919065174311609
+      },
+      {
+        "date": "2026-12-09",
+        "score": 12.919065174311609
+      },
+      {
+        "date": "2026-12-09",
+        "score": 12.919065174311609
       }
     ],
     "relations": [
@@ -4680,7 +4700,7 @@
       "score": 29.350794282833128,
       "first_match": "2026-01-26",
       "last_match": "2026-12-08",
-      "days_since_last_match": 0,
+      "days_since_last_match": 1,
       "winrate_all_time": 0.7120535714285714,
       "winrate_last_30_days": 0.7317073170731707,
       "worst_enemy": "Raphaël (21/36 58.3%)",
@@ -9219,6 +9239,26 @@
       {
         "date": "2026-12-08",
         "score": 29.350794282833128
+      },
+      {
+        "date": "2026-12-09",
+        "score": 29.350794282833128
+      },
+      {
+        "date": "2026-12-09",
+        "score": 29.350794282833128
+      },
+      {
+        "date": "2026-12-09",
+        "score": 29.350794282833128
+      },
+      {
+        "date": "2026-12-09",
+        "score": 29.350794282833128
+      },
+      {
+        "date": "2026-12-09",
+        "score": 29.350794282833128
       }
     ],
     "relations": [
@@ -9633,16 +9673,16 @@
     "player": "Roland",
     "stats": {
       "player": "Roland",
-      "matches": 317,
-      "mu": 28.305395142705493,
-      "sigma": 1.071626545123153,
-      "score": 25.090515507336033,
+      "matches": 319,
+      "mu": 28.336208301763126,
+      "sigma": 1.0676825953036526,
+      "score": 25.13316051585217,
       "first_match": "2026-01-26",
-      "last_match": "2026-12-08",
+      "last_match": "2026-12-09",
       "days_since_last_match": 0,
-      "winrate_all_time": 0.6246056782334385,
+      "winrate_all_time": 0.6238244514106583,
       "winrate_last_30_days": 0.5,
-      "worst_enemy": "BenjaminC (16/19 84.2%)",
+      "worst_enemy": "BenjaminC (17/21 81.0%)",
       "best_teammate": "BenjaminC (5/6 83.3%)",
       "longest_win_streak": 12,
       "longest_loss_streak": 6,
@@ -14178,6 +14218,26 @@
       {
         "date": "2026-12-08",
         "score": 25.090515507336033
+      },
+      {
+        "date": "2026-12-09",
+        "score": 25.090515507336033
+      },
+      {
+        "date": "2026-12-09",
+        "score": 25.007726831776836
+      },
+      {
+        "date": "2026-12-09",
+        "score": 25.13316051585217
+      },
+      {
+        "date": "2026-12-09",
+        "score": 25.13316051585217
+      },
+      {
+        "date": "2026-12-09",
+        "score": 25.13316051585217
       }
     ],
     "relations": [
@@ -14257,10 +14317,10 @@
         "player": "Roland",
         "other": "Lilou",
         "type": "opponent",
-        "matches": 43,
-        "wins": 38,
-        "losses": 5,
-        "winrate": 88.4
+        "matches": 45,
+        "wins": 39,
+        "losses": 6,
+        "winrate": 86.7
       },
       {
         "player": "Roland",
@@ -14284,10 +14344,10 @@
         "player": "Roland",
         "other": "Julia",
         "type": "teammate",
-        "matches": 13,
+        "matches": 14,
         "wins": 9,
-        "losses": 4,
-        "winrate": 69.2
+        "losses": 5,
+        "winrate": 64.3
       },
       {
         "player": "Roland",
@@ -14320,10 +14380,10 @@
         "player": "Roland",
         "other": "BenjaminC",
         "type": "opponent",
-        "matches": 19,
-        "wins": 3,
-        "losses": 16,
-        "winrate": 15.8
+        "matches": 21,
+        "wins": 4,
+        "losses": 17,
+        "winrate": 19.0
       },
       {
         "player": "Roland",
@@ -14410,10 +14470,10 @@
         "player": "Roland",
         "other": "BenjaminZ",
         "type": "teammate",
-        "matches": 26,
-        "wins": 16,
+        "matches": 27,
+        "wins": 17,
         "losses": 10,
-        "winrate": 61.5
+        "winrate": 63.0
       },
       {
         "player": "Roland",
@@ -14562,7 +14622,7 @@
       "score": 31.647319289634297,
       "first_match": "2026-01-26",
       "last_match": "2026-11-26",
-      "days_since_last_match": 12,
+      "days_since_last_match": 13,
       "winrate_all_time": 0.7478005865102639,
       "winrate_last_30_days": 0.75,
       "worst_enemy": "Lily (52/116 44.8%)",
@@ -19101,6 +19161,26 @@
       {
         "date": "2026-12-08",
         "score": 31.647319289634297
+      },
+      {
+        "date": "2026-12-09",
+        "score": 31.647319289634297
+      },
+      {
+        "date": "2026-12-09",
+        "score": 31.647319289634297
+      },
+      {
+        "date": "2026-12-09",
+        "score": 31.647319289634297
+      },
+      {
+        "date": "2026-12-09",
+        "score": 31.647319289634297
+      },
+      {
+        "date": "2026-12-09",
+        "score": 31.647319289634297
       }
     ],
     "relations": [
@@ -19485,7 +19565,7 @@
       "score": 11.52719497664731,
       "first_match": "2026-01-27",
       "last_match": "2026-12-08",
-      "days_since_last_match": 0,
+      "days_since_last_match": 1,
       "winrate_all_time": 0.3161290322580645,
       "winrate_last_30_days": 0.2727272727272727,
       "worst_enemy": "Rémi (16/17 94.1%)",
@@ -24016,6 +24096,26 @@
       {
         "date": "2026-12-08",
         "score": 11.52719497664731
+      },
+      {
+        "date": "2026-12-09",
+        "score": 11.52719497664731
+      },
+      {
+        "date": "2026-12-09",
+        "score": 11.52719497664731
+      },
+      {
+        "date": "2026-12-09",
+        "score": 11.52719497664731
+      },
+      {
+        "date": "2026-12-09",
+        "score": 11.52719497664731
+      },
+      {
+        "date": "2026-12-09",
+        "score": 11.52719497664731
       }
     ],
     "relations": [
@@ -24322,16 +24422,16 @@
     "player": "Lilou",
     "stats": {
       "player": "Lilou",
-      "matches": 367,
-      "mu": 20.84760191098522,
-      "sigma": 1.0334794480575467,
-      "score": 17.747163566812578,
+      "matches": 369,
+      "mu": 20.818811490744753,
+      "sigma": 1.0308326675544304,
+      "score": 17.726313488081463,
       "first_match": "2026-01-27",
-      "last_match": "2026-12-08",
+      "last_match": "2026-12-09",
       "days_since_last_match": 0,
-      "winrate_all_time": 0.41689373297002724,
-      "winrate_last_30_days": 0.5357142857142857,
-      "worst_enemy": "Roland (38/43 88.4%)",
+      "winrate_all_time": 0.4173441734417344,
+      "winrate_last_30_days": 0.5333333333333333,
+      "worst_enemy": "Roland (39/45 86.7%)",
       "best_teammate": "Lily (33/47 70.2%)",
       "longest_win_streak": 7,
       "longest_loss_streak": 13,
@@ -28859,6 +28959,26 @@
       {
         "date": "2026-12-08",
         "score": 17.747163566812578
+      },
+      {
+        "date": "2026-12-09",
+        "score": 17.747163566812578
+      },
+      {
+        "date": "2026-12-09",
+        "score": 17.831756971979033
+      },
+      {
+        "date": "2026-12-09",
+        "score": 17.726313488081463
+      },
+      {
+        "date": "2026-12-09",
+        "score": 17.726313488081463
+      },
+      {
+        "date": "2026-12-09",
+        "score": 17.726313488081463
       }
     ],
     "relations": [
@@ -28911,10 +29031,10 @@
         "player": "Lilou",
         "other": "Roland",
         "type": "opponent",
-        "matches": 43,
-        "wins": 5,
-        "losses": 38,
-        "winrate": 11.6
+        "matches": 45,
+        "wins": 6,
+        "losses": 39,
+        "winrate": 13.3
       },
       {
         "player": "Lilou",
@@ -28929,10 +29049,10 @@
         "player": "Lilou",
         "other": "Julia",
         "type": "opponent",
-        "matches": 21,
-        "wins": 9,
+        "matches": 22,
+        "wins": 10,
         "losses": 12,
-        "winrate": 42.9
+        "winrate": 45.5
       },
       {
         "player": "Lilou",
@@ -29037,10 +29157,10 @@
         "player": "Lilou",
         "other": "BenjaminC",
         "type": "teammate",
-        "matches": 25,
-        "wins": 14,
-        "losses": 11,
-        "winrate": 56.0
+        "matches": 27,
+        "wins": 15,
+        "losses": 12,
+        "winrate": 55.6
       },
       {
         "player": "Lilou",
@@ -29100,10 +29220,10 @@
         "player": "Lilou",
         "other": "BenjaminZ",
         "type": "opponent",
-        "matches": 34,
+        "matches": 35,
         "wins": 18,
-        "losses": 16,
-        "winrate": 52.9
+        "losses": 17,
+        "winrate": 51.4
       },
       {
         "player": "Lilou",
@@ -29243,7 +29363,7 @@
       "score": 18.923402974913945,
       "first_match": "2026-01-27",
       "last_match": "2026-12-07",
-      "days_since_last_match": 1,
+      "days_since_last_match": 2,
       "winrate_all_time": 0.4681528662420382,
       "winrate_last_30_days": 0.5428571428571428,
       "worst_enemy": "Rémi (31/39 79.5%)",
@@ -29252,7 +29372,7 @@
       "longest_loss_streak": 10,
       "highest_trueskill_score": 19.115007554582604,
       "ranking_eligible": true,
-      "rank": 10.0
+      "rank": 11.0
     },
     "history": [
       {
@@ -33774,6 +33894,26 @@
       {
         "date": "2026-12-08",
         "score": 18.923402974913945
+      },
+      {
+        "date": "2026-12-09",
+        "score": 18.923402974913945
+      },
+      {
+        "date": "2026-12-09",
+        "score": 18.923402974913945
+      },
+      {
+        "date": "2026-12-09",
+        "score": 18.923402974913945
+      },
+      {
+        "date": "2026-12-09",
+        "score": 18.923402974913945
+      },
+      {
+        "date": "2026-12-09",
+        "score": 18.923402974913945
       }
     ],
     "relations": [
@@ -34167,7 +34307,7 @@
       "score": -5.310830396674033,
       "first_match": "2026-01-27",
       "last_match": "2026-02-20",
-      "days_since_last_match": 291,
+      "days_since_last_match": 292,
       "winrate_all_time": 0.0,
       "winrate_last_30_days": 0.0,
       "worst_enemy": null,
@@ -34191,7 +34331,7 @@
       "score": 26.146844715012787,
       "first_match": "2026-01-27",
       "last_match": "2026-03-31",
-      "days_since_last_match": 252,
+      "days_since_last_match": 253,
       "winrate_all_time": 0.6292134831460674,
       "winrate_last_30_days": 0.0,
       "worst_enemy": "Roland (4/5 80.0%)",
@@ -34200,7 +34340,7 @@
       "longest_loss_streak": 7,
       "highest_trueskill_score": 26.854541302195656,
       "ranking_eligible": true,
-      "rank": 4.0
+      "rank": 3.0
     },
     "history": [
       {
@@ -38718,6 +38858,26 @@
       {
         "date": "2026-12-08",
         "score": 26.146844715012787
+      },
+      {
+        "date": "2026-12-09",
+        "score": 26.146844715012787
+      },
+      {
+        "date": "2026-12-09",
+        "score": 26.146844715012787
+      },
+      {
+        "date": "2026-12-09",
+        "score": 26.146844715012787
+      },
+      {
+        "date": "2026-12-09",
+        "score": 26.146844715012787
+      },
+      {
+        "date": "2026-12-09",
+        "score": 26.146844715012787
       }
     ],
     "relations": [
@@ -38868,7 +39028,7 @@
       "score": 17.726082572440447,
       "first_match": "2026-01-27",
       "last_match": "2026-11-05",
-      "days_since_last_match": 33,
+      "days_since_last_match": 34,
       "winrate_all_time": 0.7777777777777778,
       "winrate_last_30_days": 0.0,
       "worst_enemy": null,
@@ -38886,15 +39046,15 @@
     "player": "Julia",
     "stats": {
       "player": "Julia",
-      "matches": 137,
-      "mu": 18.930958468509914,
-      "sigma": 1.3047634052738204,
-      "score": 15.016668252688453,
+      "matches": 138,
+      "mu": 18.801256171332458,
+      "sigma": 1.2986653362102933,
+      "score": 14.905260162701577,
       "first_match": "2026-01-27",
-      "last_match": "2026-11-26",
-      "days_since_last_match": 12,
-      "winrate_all_time": 0.3722627737226277,
-      "winrate_last_30_days": 0.45,
+      "last_match": "2026-12-09",
+      "days_since_last_match": 0,
+      "winrate_all_time": 0.3695652173913043,
+      "winrate_last_30_days": 0.42857142857142855,
       "worst_enemy": "Rémi (19/20 95.0%)",
       "best_teammate": "Rémi (6/8 75.0%)",
       "longest_win_streak": 4,
@@ -43415,6 +43575,26 @@
       {
         "date": "2026-12-08",
         "score": 15.016668252688453
+      },
+      {
+        "date": "2026-12-09",
+        "score": 15.016668252688453
+      },
+      {
+        "date": "2026-12-09",
+        "score": 14.905260162701577
+      },
+      {
+        "date": "2026-12-09",
+        "score": 14.905260162701577
+      },
+      {
+        "date": "2026-12-09",
+        "score": 14.905260162701577
+      },
+      {
+        "date": "2026-12-09",
+        "score": 14.905260162701577
       }
     ],
     "relations": [
@@ -43422,10 +43602,10 @@
         "player": "Julia",
         "other": "Roland",
         "type": "teammate",
-        "matches": 13,
+        "matches": 14,
         "wins": 9,
-        "losses": 4,
-        "winrate": 69.2
+        "losses": 5,
+        "winrate": 64.3
       },
       {
         "player": "Julia",
@@ -43449,10 +43629,10 @@
         "player": "Julia",
         "other": "Lilou",
         "type": "opponent",
-        "matches": 21,
+        "matches": 22,
         "wins": 12,
-        "losses": 9,
-        "winrate": 57.1
+        "losses": 10,
+        "winrate": 54.5
       },
       {
         "player": "Julia",
@@ -43503,10 +43683,10 @@
         "player": "Julia",
         "other": "BenjaminC",
         "type": "opponent",
-        "matches": 12,
+        "matches": 13,
         "wins": 3,
-        "losses": 9,
-        "winrate": 25.0
+        "losses": 10,
+        "winrate": 23.1
       },
       {
         "player": "Julia",
@@ -43700,7 +43880,7 @@
       "score": 16.90326978204627,
       "first_match": "2026-01-27",
       "last_match": "2026-12-03",
-      "days_since_last_match": 5,
+      "days_since_last_match": 6,
       "winrate_all_time": 0.3972602739726027,
       "winrate_last_30_days": 1.0,
       "worst_enemy": "ThéoM (6/6 100.0%)",
@@ -48207,6 +48387,26 @@
       {
         "date": "2026-12-08",
         "score": 16.90326978204627
+      },
+      {
+        "date": "2026-12-09",
+        "score": 16.90326978204627
+      },
+      {
+        "date": "2026-12-09",
+        "score": 16.90326978204627
+      },
+      {
+        "date": "2026-12-09",
+        "score": 16.90326978204627
+      },
+      {
+        "date": "2026-12-09",
+        "score": 16.90326978204627
+      },
+      {
+        "date": "2026-12-09",
+        "score": 16.90326978204627
       }
     ],
     "relations": [
@@ -48369,15 +48569,15 @@
     "player": "Jules",
     "stats": {
       "player": "Jules",
-      "matches": 275,
-      "mu": 19.595422149668252,
-      "sigma": 1.0884253571530378,
-      "score": 16.33014607820914,
+      "matches": 277,
+      "mu": 19.796101358807398,
+      "sigma": 1.0844988137193752,
+      "score": 16.54260491764927,
       "first_match": "2026-01-28",
-      "last_match": "2026-12-08",
+      "last_match": "2026-12-09",
       "days_since_last_match": 0,
-      "winrate_all_time": 0.39636363636363636,
-      "winrate_last_30_days": 0.38461538461538464,
+      "winrate_all_time": 0.4007220216606498,
+      "winrate_last_30_days": 0.4074074074074074,
       "worst_enemy": "Lily (58/67 86.6%)",
       "best_teammate": "Rémi (26/37 70.3%)",
       "longest_win_streak": 5,
@@ -52866,6 +53066,26 @@
       {
         "date": "2026-12-08",
         "score": 16.33014607820914
+      },
+      {
+        "date": "2026-12-09",
+        "score": 16.33014607820914
+      },
+      {
+        "date": "2026-12-09",
+        "score": 16.33014607820914
+      },
+      {
+        "date": "2026-12-09",
+        "score": 16.33014607820914
+      },
+      {
+        "date": "2026-12-09",
+        "score": 16.44030829716293
+      },
+      {
+        "date": "2026-12-09",
+        "score": 16.54260491764927
       }
     ],
     "relations": [
@@ -52936,10 +53156,10 @@
         "player": "Jules",
         "other": "BenjaminC",
         "type": "opponent",
-        "matches": 22,
-        "wins": 7,
+        "matches": 24,
+        "wins": 9,
         "losses": 15,
-        "winrate": 31.8
+        "winrate": 37.5
       },
       {
         "player": "Jules",
@@ -53071,10 +53291,10 @@
         "player": "Jules",
         "other": "ThéoM",
         "type": "teammate",
-        "matches": 19,
-        "wins": 7,
+        "matches": 21,
+        "wins": 9,
         "losses": 12,
-        "winrate": 36.8
+        "winrate": 42.9
       },
       {
         "player": "Jules",
@@ -53217,22 +53437,22 @@
     "player": "BenjaminC",
     "stats": {
       "player": "BenjaminC",
-      "matches": 207,
-      "mu": 29.43516168641471,
-      "sigma": 1.0949126453111777,
-      "score": 26.150423750481174,
+      "matches": 212,
+      "mu": 29.21991285651322,
+      "sigma": 1.0873673256921252,
+      "score": 25.957810879436842,
       "first_match": "2026-01-28",
-      "last_match": "2026-12-08",
+      "last_match": "2026-12-09",
       "days_since_last_match": 0,
-      "winrate_all_time": 0.6231884057971014,
-      "winrate_last_30_days": 0.7647058823529411,
+      "winrate_all_time": 0.6179245283018868,
+      "winrate_last_30_days": 0.7321428571428571,
       "worst_enemy": "Rémi (34/50 68.0%)",
       "best_teammate": "Rémi (10/10 100.0%)",
       "longest_win_streak": 10,
       "longest_loss_streak": 4,
       "highest_trueskill_score": 26.265039931538496,
       "ranking_eligible": true,
-      "rank": 3.0
+      "rank": 4.0
     },
     "history": [
       {
@@ -57710,6 +57930,26 @@
       {
         "date": "2026-12-08",
         "score": 26.150423750481174
+      },
+      {
+        "date": "2026-12-09",
+        "score": 26.165204179075758
+      },
+      {
+        "date": "2026-12-09",
+        "score": 26.263025657955158
+      },
+      {
+        "date": "2026-12-09",
+        "score": 26.14749017140687
+      },
+      {
+        "date": "2026-12-09",
+        "score": 26.04924555433863
+      },
+      {
+        "date": "2026-12-09",
+        "score": 25.957810879436842
       }
     ],
     "relations": [
@@ -57726,10 +57966,10 @@
         "player": "BenjaminC",
         "other": "Julia",
         "type": "opponent",
-        "matches": 12,
-        "wins": 9,
+        "matches": 13,
+        "wins": 10,
         "losses": 3,
-        "winrate": 75.0
+        "winrate": 76.9
       },
       {
         "player": "BenjaminC",
@@ -57762,10 +58002,10 @@
         "player": "BenjaminC",
         "other": "Roland",
         "type": "opponent",
-        "matches": 19,
-        "wins": 16,
-        "losses": 3,
-        "winrate": 84.2
+        "matches": 21,
+        "wins": 17,
+        "losses": 4,
+        "winrate": 81.0
       },
       {
         "player": "BenjaminC",
@@ -57798,10 +58038,10 @@
         "player": "BenjaminC",
         "other": "Lilou",
         "type": "teammate",
-        "matches": 25,
-        "wins": 14,
-        "losses": 11,
-        "winrate": 56.0
+        "matches": 27,
+        "wins": 15,
+        "losses": 12,
+        "winrate": 55.6
       },
       {
         "player": "BenjaminC",
@@ -57825,10 +58065,10 @@
         "player": "BenjaminC",
         "other": "Jules",
         "type": "opponent",
-        "matches": 22,
+        "matches": 24,
         "wins": 15,
-        "losses": 7,
-        "winrate": 68.2
+        "losses": 9,
+        "winrate": 62.5
       },
       {
         "player": "BenjaminC",
@@ -57888,10 +58128,10 @@
         "player": "BenjaminC",
         "other": "ThéoM",
         "type": "opponent",
-        "matches": 56,
-        "wins": 35,
-        "losses": 21,
-        "winrate": 62.5
+        "matches": 59,
+        "wins": 36,
+        "losses": 23,
+        "winrate": 61.0
       },
       {
         "player": "BenjaminC",
@@ -57924,10 +58164,10 @@
         "player": "BenjaminC",
         "other": "BenjaminZ",
         "type": "opponent",
-        "matches": 13,
+        "matches": 14,
         "wins": 8,
-        "losses": 5,
-        "winrate": 61.5
+        "losses": 6,
+        "winrate": 57.1
       },
       {
         "player": "BenjaminC",
@@ -57978,10 +58218,10 @@
         "player": "BenjaminC",
         "other": "PabloR",
         "type": "teammate",
-        "matches": 5,
-        "wins": 3,
+        "matches": 6,
+        "wins": 4,
         "losses": 2,
-        "winrate": 60.0
+        "winrate": 66.7
       },
       {
         "player": "BenjaminC",
@@ -57996,8 +58236,8 @@
         "player": "BenjaminC",
         "other": "Moana",
         "type": "opponent",
-        "matches": 7,
-        "wins": 7,
+        "matches": 8,
+        "wins": 8,
         "losses": 0,
         "winrate": 100.0
       },
@@ -58005,10 +58245,10 @@
         "player": "BenjaminC",
         "other": "Justin",
         "type": "teammate",
-        "matches": 6,
+        "matches": 8,
         "wins": 5,
-        "losses": 1,
-        "winrate": 83.3
+        "losses": 3,
+        "winrate": 62.5
       },
       {
         "player": "BenjaminC",
@@ -58031,7 +58271,7 @@
       "score": -2.219031237399598,
       "first_match": "2026-01-29",
       "last_match": "2026-01-29",
-      "days_since_last_match": 313,
+      "days_since_last_match": 314,
       "winrate_all_time": 0.0,
       "winrate_last_30_days": 0.0,
       "worst_enemy": null,
@@ -58055,7 +58295,7 @@
       "score": 10.502246455419685,
       "first_match": "2026-01-30",
       "last_match": "2026-02-26",
-      "days_since_last_match": 285,
+      "days_since_last_match": 286,
       "winrate_all_time": 0.375,
       "winrate_last_30_days": 0.0,
       "worst_enemy": null,
@@ -58079,7 +58319,7 @@
       "score": 17.558724607095296,
       "first_match": "2026-01-30",
       "last_match": "2026-10-23",
-      "days_since_last_match": 46,
+      "days_since_last_match": 47,
       "winrate_all_time": 0.7058823529411765,
       "winrate_last_30_days": 0.0,
       "worst_enemy": "Rémi (3/5 60.0%)",
@@ -62490,6 +62730,26 @@
       {
         "date": "2026-12-08",
         "score": 17.558724607095296
+      },
+      {
+        "date": "2026-12-09",
+        "score": 17.558724607095296
+      },
+      {
+        "date": "2026-12-09",
+        "score": 17.558724607095296
+      },
+      {
+        "date": "2026-12-09",
+        "score": 17.558724607095296
+      },
+      {
+        "date": "2026-12-09",
+        "score": 17.558724607095296
+      },
+      {
+        "date": "2026-12-09",
+        "score": 17.558724607095296
       }
     ],
     "relations": [
@@ -62532,7 +62792,7 @@
       "score": -1.6441502533594665,
       "first_match": "2026-01-30",
       "last_match": "2026-02-06",
-      "days_since_last_match": 305,
+      "days_since_last_match": 306,
       "winrate_all_time": 0.0,
       "winrate_last_30_days": 0.0,
       "worst_enemy": null,
@@ -62556,7 +62816,7 @@
       "score": 19.16046835745481,
       "first_match": "2026-02-02",
       "last_match": "2026-10-16",
-      "days_since_last_match": 53,
+      "days_since_last_match": 54,
       "winrate_all_time": 0.5058823529411764,
       "winrate_last_30_days": 0.0,
       "worst_enemy": "Lily (16/21 76.2%)",
@@ -66935,6 +67195,26 @@
       {
         "date": "2026-12-08",
         "score": 19.16046835745481
+      },
+      {
+        "date": "2026-12-09",
+        "score": 19.16046835745481
+      },
+      {
+        "date": "2026-12-09",
+        "score": 19.16046835745481
+      },
+      {
+        "date": "2026-12-09",
+        "score": 19.16046835745481
+      },
+      {
+        "date": "2026-12-09",
+        "score": 19.16046835745481
+      },
+      {
+        "date": "2026-12-09",
+        "score": 19.16046835745481
       }
     ],
     "relations": [
@@ -67103,7 +67383,7 @@
       "score": 15.516051655266507,
       "first_match": "2026-02-02",
       "last_match": "2026-11-10",
-      "days_since_last_match": 28,
+      "days_since_last_match": 29,
       "winrate_all_time": 0.4246575342465753,
       "winrate_last_30_days": 0.6666666666666666,
       "worst_enemy": "Rémi (6/6 100.0%)",
@@ -71478,6 +71758,26 @@
       {
         "date": "2026-12-08",
         "score": 15.516051655266507
+      },
+      {
+        "date": "2026-12-09",
+        "score": 15.516051655266507
+      },
+      {
+        "date": "2026-12-09",
+        "score": 15.516051655266507
+      },
+      {
+        "date": "2026-12-09",
+        "score": 15.516051655266507
+      },
+      {
+        "date": "2026-12-09",
+        "score": 15.516051655266507
+      },
+      {
+        "date": "2026-12-09",
+        "score": 15.516051655266507
       }
     ],
     "relations": [
@@ -71646,7 +71946,7 @@
       "score": 5.28916547930163,
       "first_match": "2026-02-03",
       "last_match": "2026-02-03",
-      "days_since_last_match": 308,
+      "days_since_last_match": 309,
       "winrate_all_time": 1.0,
       "winrate_last_30_days": 0.0,
       "worst_enemy": null,
@@ -71670,7 +71970,7 @@
       "score": 15.523479743824112,
       "first_match": "2026-02-04",
       "last_match": "2026-12-04",
-      "days_since_last_match": 4,
+      "days_since_last_match": 5,
       "winrate_all_time": 0.405,
       "winrate_last_30_days": 0.3888888888888889,
       "worst_enemy": "BenjaminC (11/12 91.7%)",
@@ -76025,6 +76325,26 @@
       {
         "date": "2026-12-08",
         "score": 15.523479743824112
+      },
+      {
+        "date": "2026-12-09",
+        "score": 15.523479743824112
+      },
+      {
+        "date": "2026-12-09",
+        "score": 15.523479743824112
+      },
+      {
+        "date": "2026-12-09",
+        "score": 15.523479743824112
+      },
+      {
+        "date": "2026-12-09",
+        "score": 15.523479743824112
+      },
+      {
+        "date": "2026-12-09",
+        "score": 15.523479743824112
       }
     ],
     "relations": [
@@ -76373,7 +76693,7 @@
       "score": 14.599591029471235,
       "first_match": "2026-02-04",
       "last_match": "2026-11-27",
-      "days_since_last_match": 11,
+      "days_since_last_match": 12,
       "winrate_all_time": 0.41379310344827586,
       "winrate_last_30_days": 0.16666666666666666,
       "worst_enemy": "Rémi (17/17 100.0%)",
@@ -80728,6 +81048,26 @@
       {
         "date": "2026-12-08",
         "score": 14.599591029471235
+      },
+      {
+        "date": "2026-12-09",
+        "score": 14.599591029471235
+      },
+      {
+        "date": "2026-12-09",
+        "score": 14.599591029471235
+      },
+      {
+        "date": "2026-12-09",
+        "score": 14.599591029471235
+      },
+      {
+        "date": "2026-12-09",
+        "score": 14.599591029471235
+      },
+      {
+        "date": "2026-12-09",
+        "score": 14.599591029471235
       }
     ],
     "relations": [
@@ -80962,15 +81302,15 @@
     "player": "ThéoM",
     "stats": {
       "player": "ThéoM",
-      "matches": 374,
-      "mu": 25.91895981686713,
-      "sigma": 1.0355149899280358,
-      "score": 22.812414847083023,
+      "matches": 377,
+      "mu": 26.08475379529016,
+      "sigma": 1.0350312130118502,
+      "score": 22.979660156254607,
       "first_match": "2026-02-04",
-      "last_match": "2026-12-08",
+      "last_match": "2026-12-09",
       "days_since_last_match": 0,
-      "winrate_all_time": 0.5748663101604278,
-      "winrate_last_30_days": 0.6379310344827587,
+      "winrate_all_time": 0.5755968169761273,
+      "winrate_last_30_days": 0.639344262295082,
       "worst_enemy": "Rémi (45/64 70.3%)",
       "best_teammate": "Roland (35/44 79.5%)",
       "longest_win_streak": 11,
@@ -85323,6 +85663,26 @@
       {
         "date": "2026-12-08",
         "score": 22.812414847083023
+      },
+      {
+        "date": "2026-12-09",
+        "score": 22.790425570951356
+      },
+      {
+        "date": "2026-12-09",
+        "score": 22.790425570951356
+      },
+      {
+        "date": "2026-12-09",
+        "score": 22.790425570951356
+      },
+      {
+        "date": "2026-12-09",
+        "score": 22.888524236875835
+      },
+      {
+        "date": "2026-12-09",
+        "score": 22.979660156254607
       }
     ],
     "relations": [
@@ -85483,19 +85843,19 @@
         "player": "ThéoM",
         "other": "BenjaminC",
         "type": "opponent",
-        "matches": 56,
-        "wins": 21,
-        "losses": 35,
-        "winrate": 37.5
+        "matches": 59,
+        "wins": 23,
+        "losses": 36,
+        "winrate": 39.0
       },
       {
         "player": "ThéoM",
         "other": "Jules",
         "type": "teammate",
-        "matches": 19,
-        "wins": 7,
+        "matches": 21,
+        "wins": 9,
         "losses": 12,
-        "winrate": 36.8
+        "winrate": 42.9
       },
       {
         "player": "ThéoM",
@@ -85672,10 +86032,10 @@
         "player": "ThéoM",
         "other": "PabloR",
         "type": "opponent",
-        "matches": 15,
+        "matches": 16,
         "wins": 12,
-        "losses": 3,
-        "winrate": 80.0
+        "losses": 4,
+        "winrate": 75.0
       },
       {
         "player": "ThéoM",
@@ -85690,10 +86050,10 @@
         "player": "ThéoM",
         "other": "Justin",
         "type": "opponent",
-        "matches": 9,
-        "wins": 6,
+        "matches": 11,
+        "wins": 8,
         "losses": 3,
-        "winrate": 66.7
+        "winrate": 72.7
       }
     ]
   },
@@ -85707,7 +86067,7 @@
       "score": -2.202277508018227,
       "first_match": "2026-02-04",
       "last_match": "2026-04-03",
-      "days_since_last_match": 249,
+      "days_since_last_match": 250,
       "winrate_all_time": 0.2857142857142857,
       "winrate_last_30_days": 0.0,
       "worst_enemy": "Loïc (4/7 57.1%)",
@@ -85741,7 +86101,7 @@
       "score": 19.443106771488463,
       "first_match": "2026-02-04",
       "last_match": "2026-12-08",
-      "days_since_last_match": 0,
+      "days_since_last_match": 1,
       "winrate_all_time": 0.47333333333333333,
       "winrate_last_30_days": 0.5,
       "worst_enemy": "Lily (34/42 81.0%)",
@@ -90088,6 +90448,26 @@
       {
         "date": "2026-12-08",
         "score": 19.443106771488463
+      },
+      {
+        "date": "2026-12-09",
+        "score": 19.443106771488463
+      },
+      {
+        "date": "2026-12-09",
+        "score": 19.443106771488463
+      },
+      {
+        "date": "2026-12-09",
+        "score": 19.443106771488463
+      },
+      {
+        "date": "2026-12-09",
+        "score": 19.443106771488463
+      },
+      {
+        "date": "2026-12-09",
+        "score": 19.443106771488463
       }
     ],
     "relations": [
@@ -90373,7 +90753,7 @@
       "score": 10.76722559859838,
       "first_match": "2026-02-04",
       "last_match": "2026-09-15",
-      "days_since_last_match": 84,
+      "days_since_last_match": 85,
       "winrate_all_time": 0.3333333333333333,
       "winrate_last_30_days": 0.0,
       "worst_enemy": null,
@@ -90391,22 +90771,22 @@
     "player": "BenjaminZ",
     "stats": {
       "player": "BenjaminZ",
-      "matches": 210,
-      "mu": 22.144182071916244,
-      "sigma": 1.1169930335864524,
-      "score": 18.793202971156887,
+      "matches": 211,
+      "mu": 22.273230056805783,
+      "sigma": 1.1137764725671744,
+      "score": 18.93190063910426,
       "first_match": "2026-02-05",
-      "last_match": "2026-12-08",
+      "last_match": "2026-12-09",
       "days_since_last_match": 0,
-      "winrate_all_time": 0.38095238095238093,
-      "winrate_last_30_days": 0.45454545454545453,
+      "winrate_all_time": 0.38388625592417064,
+      "winrate_last_30_days": 0.4782608695652174,
       "worst_enemy": "Rémi (26/29 89.7%)",
       "best_teammate": "Rémi (11/15 73.3%)",
       "longest_win_streak": 7,
       "longest_loss_streak": 17,
       "highest_trueskill_score": 19.662334707721193,
       "ranking_eligible": true,
-      "rank": 11.0
+      "rank": 10.0
     },
     "history": [
       {
@@ -94696,6 +95076,26 @@
       {
         "date": "2026-12-08",
         "score": 18.793202971156887
+      },
+      {
+        "date": "2026-12-09",
+        "score": 18.793202971156887
+      },
+      {
+        "date": "2026-12-09",
+        "score": 18.793202971156887
+      },
+      {
+        "date": "2026-12-09",
+        "score": 18.93190063910426
+      },
+      {
+        "date": "2026-12-09",
+        "score": 18.93190063910426
+      },
+      {
+        "date": "2026-12-09",
+        "score": 18.93190063910426
       }
     ],
     "relations": [
@@ -94703,10 +95103,10 @@
         "player": "BenjaminZ",
         "other": "Roland",
         "type": "teammate",
-        "matches": 26,
-        "wins": 16,
+        "matches": 27,
+        "wins": 17,
         "losses": 10,
-        "winrate": 61.5
+        "winrate": 63.0
       },
       {
         "player": "BenjaminZ",
@@ -94748,10 +95148,10 @@
         "player": "BenjaminZ",
         "other": "Lilou",
         "type": "opponent",
-        "matches": 34,
-        "wins": 16,
+        "matches": 35,
+        "wins": 17,
         "losses": 18,
-        "winrate": 47.1
+        "winrate": 48.6
       },
       {
         "player": "BenjaminZ",
@@ -94811,10 +95211,10 @@
         "player": "BenjaminZ",
         "other": "BenjaminC",
         "type": "opponent",
-        "matches": 13,
-        "wins": 5,
+        "matches": 14,
+        "wins": 6,
         "losses": 8,
-        "winrate": 38.5
+        "winrate": 42.9
       },
       {
         "player": "BenjaminZ",
@@ -95035,7 +95435,7 @@
       "score": 10.748007678011483,
       "first_match": "2026-02-06",
       "last_match": "2026-03-30",
-      "days_since_last_match": 253,
+      "days_since_last_match": 254,
       "winrate_all_time": 0.45454545454545453,
       "winrate_last_30_days": 0.0,
       "worst_enemy": "Lilou (4/5 80.0%)",
@@ -99298,6 +99698,26 @@
       {
         "date": "2026-12-08",
         "score": 10.748007678011483
+      },
+      {
+        "date": "2026-12-09",
+        "score": 10.748007678011483
+      },
+      {
+        "date": "2026-12-09",
+        "score": 10.748007678011483
+      },
+      {
+        "date": "2026-12-09",
+        "score": 10.748007678011483
+      },
+      {
+        "date": "2026-12-09",
+        "score": 10.748007678011483
+      },
+      {
+        "date": "2026-12-09",
+        "score": 10.748007678011483
       }
     ],
     "relations": [
@@ -99322,7 +99742,7 @@
       "score": 6.172692233814233,
       "first_match": "2026-02-09",
       "last_match": "2026-10-14",
-      "days_since_last_match": 55,
+      "days_since_last_match": 56,
       "winrate_all_time": 0.2857142857142857,
       "winrate_last_30_days": 0.0,
       "worst_enemy": null,
@@ -99346,7 +99766,7 @@
       "score": 16.57573654250824,
       "first_match": "2026-02-10",
       "last_match": "2026-08-18",
-      "days_since_last_match": 112,
+      "days_since_last_match": 113,
       "winrate_all_time": 0.5714285714285714,
       "winrate_last_30_days": 0.0,
       "worst_enemy": "Lily (4/5 80.0%)",
@@ -103417,6 +103837,26 @@
       {
         "date": "2026-12-08",
         "score": 16.57573654250824
+      },
+      {
+        "date": "2026-12-09",
+        "score": 16.57573654250824
+      },
+      {
+        "date": "2026-12-09",
+        "score": 16.57573654250824
+      },
+      {
+        "date": "2026-12-09",
+        "score": 16.57573654250824
+      },
+      {
+        "date": "2026-12-09",
+        "score": 16.57573654250824
+      },
+      {
+        "date": "2026-12-09",
+        "score": 16.57573654250824
       }
     ],
     "relations": [
@@ -103450,7 +103890,7 @@
       "score": 2.601687451539913,
       "first_match": "2026-02-20",
       "last_match": "2026-02-20",
-      "days_since_last_match": 291,
+      "days_since_last_match": 292,
       "winrate_all_time": 0.5,
       "winrate_last_30_days": 0.0,
       "worst_enemy": null,
@@ -103474,7 +103914,7 @@
       "score": -0.057726986521867474,
       "first_match": "2026-03-03",
       "last_match": "2026-03-03",
-      "days_since_last_match": 280,
+      "days_since_last_match": 281,
       "winrate_all_time": 0.0,
       "winrate_last_30_days": 0.0,
       "worst_enemy": null,
@@ -103498,7 +103938,7 @@
       "score": 7.64398342975782,
       "first_match": "2026-06-10",
       "last_match": "2026-07-31",
-      "days_since_last_match": 130,
+      "days_since_last_match": 131,
       "winrate_all_time": 0.24705882352941178,
       "winrate_last_30_days": 0.0,
       "worst_enemy": "Lily (12/12 100.0%)",
@@ -103507,7 +103947,7 @@
       "longest_loss_streak": 10,
       "highest_trueskill_score": 8.319123944072995,
       "ranking_eligible": true,
-      "rank": 27.0
+      "rank": 26.0
     },
     "history": [
       {
@@ -107161,6 +107601,26 @@
       {
         "date": "2026-12-08",
         "score": 7.64398342975782
+      },
+      {
+        "date": "2026-12-09",
+        "score": 7.64398342975782
+      },
+      {
+        "date": "2026-12-09",
+        "score": 7.64398342975782
+      },
+      {
+        "date": "2026-12-09",
+        "score": 7.64398342975782
+      },
+      {
+        "date": "2026-12-09",
+        "score": 7.64398342975782
+      },
+      {
+        "date": "2026-12-09",
+        "score": 7.64398342975782
       }
     ],
     "relations": [
@@ -107365,7 +107825,7 @@
       "score": 8.736219035566153,
       "first_match": "2026-06-16",
       "last_match": "2026-06-26",
-      "days_since_last_match": 165,
+      "days_since_last_match": 166,
       "winrate_all_time": 0.5,
       "winrate_last_30_days": 0.0,
       "worst_enemy": null,
@@ -107389,7 +107849,7 @@
       "score": -0.6553506290934124,
       "first_match": "2026-06-17",
       "last_match": "2026-06-17",
-      "days_since_last_match": 174,
+      "days_since_last_match": 175,
       "winrate_all_time": 0.0,
       "winrate_last_30_days": 0.0,
       "worst_enemy": null,
@@ -107413,7 +107873,7 @@
       "score": -1.9446102836629144,
       "first_match": "2026-06-18",
       "last_match": "2026-06-18",
-      "days_since_last_match": 173,
+      "days_since_last_match": 174,
       "winrate_all_time": 0.0,
       "winrate_last_30_days": 0.0,
       "worst_enemy": null,
@@ -107437,7 +107897,7 @@
       "score": 2.644000837227445,
       "first_match": "2026-07-01",
       "last_match": "2026-10-09",
-      "days_since_last_match": 60,
+      "days_since_last_match": 61,
       "winrate_all_time": 0.3333333333333333,
       "winrate_last_30_days": 0.0,
       "worst_enemy": null,
@@ -107461,7 +107921,7 @@
       "score": 2.403466819786974,
       "first_match": "2026-07-21",
       "last_match": "2026-07-21",
-      "days_since_last_match": 140,
+      "days_since_last_match": 141,
       "winrate_all_time": 0.5,
       "winrate_last_30_days": 0.0,
       "worst_enemy": null,
@@ -107485,7 +107945,7 @@
       "score": 19.014650466769247,
       "first_match": "2026-07-27",
       "last_match": "2026-11-04",
-      "days_since_last_match": 34,
+      "days_since_last_match": 35,
       "winrate_all_time": 0.44680851063829785,
       "winrate_last_30_days": 0.0,
       "worst_enemy": "Rémi (6/7 85.7%)",
@@ -110392,6 +110852,26 @@
       {
         "date": "2026-12-08",
         "score": 19.014650466769247
+      },
+      {
+        "date": "2026-12-09",
+        "score": 19.014650466769247
+      },
+      {
+        "date": "2026-12-09",
+        "score": 19.014650466769247
+      },
+      {
+        "date": "2026-12-09",
+        "score": 19.014650466769247
+      },
+      {
+        "date": "2026-12-09",
+        "score": 19.014650466769247
+      },
+      {
+        "date": "2026-12-09",
+        "score": 19.014650466769247
       }
     ],
     "relations": [
@@ -110614,7 +111094,7 @@
       "score": -0.6559786209491101,
       "first_match": "2026-08-25",
       "last_match": "2026-11-12",
-      "days_since_last_match": 26,
+      "days_since_last_match": 27,
       "winrate_all_time": 0.0,
       "winrate_last_30_days": 0.0,
       "worst_enemy": null,
@@ -110638,7 +111118,7 @@
       "score": 16.960842458391742,
       "first_match": "2026-09-15",
       "last_match": "2026-09-15",
-      "days_since_last_match": 84,
+      "days_since_last_match": 85,
       "winrate_all_time": 0.8333333333333334,
       "winrate_last_30_days": 0.0,
       "worst_enemy": null,
@@ -110662,7 +111142,7 @@
       "score": -0.538495112688242,
       "first_match": "2026-09-15",
       "last_match": "2026-09-15",
-      "days_since_last_match": 84,
+      "days_since_last_match": 85,
       "winrate_all_time": 0.0,
       "winrate_last_30_days": 0.0,
       "worst_enemy": null,
@@ -110686,7 +111166,7 @@
       "score": 9.73960031110462,
       "first_match": "2026-09-16",
       "last_match": "2026-12-07",
-      "days_since_last_match": 1,
+      "days_since_last_match": 2,
       "winrate_all_time": 0.22340425531914893,
       "winrate_last_30_days": 0.3,
       "worst_enemy": "Rémi (11/11 100.0%)",
@@ -112569,6 +113049,26 @@
       {
         "date": "2026-12-08",
         "score": 9.73960031110462
+      },
+      {
+        "date": "2026-12-09",
+        "score": 9.73960031110462
+      },
+      {
+        "date": "2026-12-09",
+        "score": 9.73960031110462
+      },
+      {
+        "date": "2026-12-09",
+        "score": 9.73960031110462
+      },
+      {
+        "date": "2026-12-09",
+        "score": 9.73960031110462
+      },
+      {
+        "date": "2026-12-09",
+        "score": 9.73960031110462
       }
     ],
     "relations": [
@@ -112803,15 +113303,15 @@
     "player": "PabloR",
     "stats": {
       "player": "PabloR",
-      "matches": 76,
-      "mu": 19.135139862276137,
-      "sigma": 1.5427442284251383,
-      "score": 14.506907177000723,
+      "matches": 77,
+      "mu": 19.17208359382067,
+      "sigma": 1.5397723892948043,
+      "score": 14.552766425936257,
       "first_match": "2026-10-02",
-      "last_match": "2026-12-08",
+      "last_match": "2026-12-09",
       "days_since_last_match": 0,
-      "winrate_all_time": 0.40789473684210525,
-      "winrate_last_30_days": 0.35135135135135137,
+      "winrate_all_time": 0.4155844155844156,
+      "winrate_last_30_days": 0.3684210526315789,
       "worst_enemy": "Paul (9/10 90.0%)",
       "best_teammate": "Lily (6/6 100.0%)",
       "longest_win_streak": 3,
@@ -114412,6 +114912,26 @@
       {
         "date": "2026-12-08",
         "score": 14.506907177000723
+      },
+      {
+        "date": "2026-12-09",
+        "score": 14.552766425936257
+      },
+      {
+        "date": "2026-12-09",
+        "score": 14.552766425936257
+      },
+      {
+        "date": "2026-12-09",
+        "score": 14.552766425936257
+      },
+      {
+        "date": "2026-12-09",
+        "score": 14.552766425936257
+      },
+      {
+        "date": "2026-12-09",
+        "score": 14.552766425936257
       }
     ],
     "relations": [
@@ -114509,10 +115029,10 @@
         "player": "PabloR",
         "other": "BenjaminC",
         "type": "teammate",
-        "matches": 5,
-        "wins": 3,
+        "matches": 6,
+        "wins": 4,
         "losses": 2,
-        "winrate": 60.0
+        "winrate": 66.7
       },
       {
         "player": "PabloR",
@@ -114554,19 +115074,19 @@
         "player": "PabloR",
         "other": "ThéoM",
         "type": "opponent",
-        "matches": 15,
-        "wins": 3,
+        "matches": 16,
+        "wins": 4,
         "losses": 12,
-        "winrate": 20.0
+        "winrate": 25.0
       },
       {
         "player": "PabloR",
         "other": "Moana",
         "type": "opponent",
-        "matches": 13,
-        "wins": 11,
+        "matches": 14,
+        "wins": 12,
         "losses": 2,
-        "winrate": 84.6
+        "winrate": 85.7
       },
       {
         "player": "PabloR",
@@ -114610,16 +115130,16 @@
     "player": "Moana",
     "stats": {
       "player": "Moana",
-      "matches": 36,
-      "mu": 8.148945162468518,
-      "sigma": 2.52449707795238,
-      "score": 0.5754539286113785,
+      "matches": 37,
+      "mu": 8.050201258495587,
+      "sigma": 2.5029932297828426,
+      "score": 0.5412215691470594,
       "first_match": "2026-10-07",
-      "last_match": "2026-12-08",
+      "last_match": "2026-12-09",
       "days_since_last_match": 0,
-      "winrate_all_time": 0.1111111111111111,
-      "winrate_last_30_days": 0.14285714285714285,
-      "worst_enemy": "BenjaminC (7/7 100.0%)",
+      "winrate_all_time": 0.10810810810810811,
+      "winrate_last_30_days": 0.13636363636363635,
+      "worst_enemy": "BenjaminC (8/8 100.0%)",
       "best_teammate": "Roland (1/7 14.3%)",
       "longest_win_streak": 1,
       "longest_loss_streak": 10,
@@ -116119,6 +116639,26 @@
       {
         "date": "2026-12-08",
         "score": 0.5754539286113785
+      },
+      {
+        "date": "2026-12-09",
+        "score": 0.5412215691470594
+      },
+      {
+        "date": "2026-12-09",
+        "score": 0.5412215691470594
+      },
+      {
+        "date": "2026-12-09",
+        "score": 0.5412215691470594
+      },
+      {
+        "date": "2026-12-09",
+        "score": 0.5412215691470594
+      },
+      {
+        "date": "2026-12-09",
+        "score": 0.5412215691470594
       }
     ],
     "relations": [
@@ -116144,18 +116684,18 @@
         "player": "Moana",
         "other": "PabloR",
         "type": "opponent",
-        "matches": 13,
+        "matches": 14,
         "wins": 2,
-        "losses": 11,
-        "winrate": 15.4
+        "losses": 12,
+        "winrate": 14.3
       },
       {
         "player": "Moana",
         "other": "BenjaminC",
         "type": "opponent",
-        "matches": 7,
+        "matches": 8,
         "wins": 0,
-        "losses": 7,
+        "losses": 8,
         "winrate": 0.0
       },
       {
@@ -116197,7 +116737,7 @@
       "score": 13.508942527651401,
       "first_match": "2026-10-09",
       "last_match": "2026-11-05",
-      "days_since_last_match": 33,
+      "days_since_last_match": 34,
       "winrate_all_time": 0.375,
       "winrate_last_30_days": 0.0,
       "worst_enemy": null,
@@ -116215,22 +116755,22 @@
     "player": "Justin",
     "stats": {
       "player": "Justin",
-      "matches": 34,
-      "mu": 14.652676730463783,
-      "sigma": 2.2612439650947875,
-      "score": 7.868944835179421,
+      "matches": 36,
+      "mu": 13.80542280386514,
+      "sigma": 2.1743047699956577,
+      "score": 7.282508493878167,
       "first_match": "2026-11-02",
-      "last_match": "2026-12-08",
+      "last_match": "2026-12-09",
       "days_since_last_match": 0,
-      "winrate_all_time": 0.3235294117647059,
-      "winrate_last_30_days": 0.3548387096774194,
+      "winrate_all_time": 0.3055555555555556,
+      "winrate_last_30_days": 0.3333333333333333,
       "worst_enemy": "Julia (5/5 100.0%)",
-      "best_teammate": "BenjaminC (5/6 83.3%)",
+      "best_teammate": "BenjaminC (5/8 62.5%)",
       "longest_win_streak": 2,
       "longest_loss_streak": 6,
       "highest_trueskill_score": 7.915121955779226,
       "ranking_eligible": true,
-      "rank": 26.0
+      "rank": 27.0
     },
     "history": [
       {
@@ -117084,6 +117624,26 @@
       {
         "date": "2026-12-08",
         "score": 7.868944835179421
+      },
+      {
+        "date": "2026-12-09",
+        "score": 7.868944835179421
+      },
+      {
+        "date": "2026-12-09",
+        "score": 7.868944835179421
+      },
+      {
+        "date": "2026-12-09",
+        "score": 7.868944835179421
+      },
+      {
+        "date": "2026-12-09",
+        "score": 7.55862769885216
+      },
+      {
+        "date": "2026-12-09",
+        "score": 7.282508493878167
       }
     ],
     "relations": [
@@ -117091,19 +117651,19 @@
         "player": "Justin",
         "other": "ThéoM",
         "type": "opponent",
-        "matches": 9,
+        "matches": 11,
         "wins": 3,
-        "losses": 6,
-        "winrate": 33.3
+        "losses": 8,
+        "winrate": 27.3
       },
       {
         "player": "Justin",
         "other": "BenjaminC",
         "type": "teammate",
-        "matches": 6,
+        "matches": 8,
         "wins": 5,
-        "losses": 1,
-        "winrate": 83.3
+        "losses": 3,
+        "winrate": 62.5
       },
       {
         "player": "Justin",

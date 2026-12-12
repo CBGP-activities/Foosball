@@ -6,18 +6,6 @@
       "Lilou"
     ],
     "team_blue": [
-      "Julia",
-      "Roland"
-    ],
-    "winner": "red"
-  },
-  {
-    "date": "2026-12-09 00:00:00",
-    "team_red": [
-      "BenjaminC",
-      "Lilou"
-    ],
-    "team_blue": [
       "Roland",
       "BenjaminZ"
     ],
@@ -238,5 +226,17 @@
       "Lilou"
     ],
     "winner": "blue"
+  },
+  {
+    "date": "2026-12-11 00:00:00",
+    "team_red": [
+      "BenjaminC",
+      "Justin"
+    ],
+    "team_blue": [
+      "Lily",
+      "Jules"
+    ],
+    "winner": "red"
   }
 ]

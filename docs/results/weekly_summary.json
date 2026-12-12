@@ -2921,7 +2921,7 @@
     "best_trueskill_gain": [
       {
         "player": "BenjaminC",
-        "gain": 0.98
+        "gain": 0.8
       },
       {
         "player": "PabloR",
@@ -3014,7 +3014,7 @@
       },
       {
         "player": "PabloR",
-        "gain": 0.46
+        "gain": 0.42
       }
     ],
     "ranking_climbers": [
@@ -3043,7 +3043,7 @@
   {
     "week_start": "2026-12-07",
     "week_end": "2026-12-11",
-    "matches_played": 36,
+    "matches_played": 37,
     "new_players": [],
     "most_active": [
       {
@@ -3056,7 +3056,7 @@
       },
       {
         "player": "Lily",
-        "matches": 14
+        "matches": 15
       }
     ],
     "most_wins": [
@@ -3068,7 +3068,7 @@
       {
         "player": "Lily",
         "wins": 10,
-        "matches": 14
+        "matches": 15
       },
       {
         "player": "PabloR",
@@ -3079,29 +3079,29 @@
     "best_trueskill_gain": [
       {
         "player": "Justin",
-        "gain": 2.44
+        "gain": 3.31
       },
       {
         "player": "PabloR",
-        "gain": 1.12
+        "gain": 1.15
       },
       {
         "player": "Jules",
-        "gain": 0.89
+        "gain": 0.69
       }
     ],
     "ranking_climbers": [
+      {
+        "player": "Justin",
+        "places": 3,
+        "old_rank": 33,
+        "new_rank": 30
+      },
       {
         "player": "PabloR",
         "places": 2,
         "old_rank": 23,
         "new_rank": 21
-      },
-      {
-        "player": "Justin",
-        "places": 2,
-        "old_rank": 33,
-        "new_rank": 31
       },
       {
         "player": "Benoit",

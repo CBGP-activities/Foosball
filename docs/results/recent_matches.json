@@ -194,18 +194,6 @@
   {
     "date": "2026-12-15 00:00:00",
     "team_red": [
-      "EmmanuelP",
-      "Rémi"
-    ],
-    "team_blue": [
-      "Lily",
-      "Joris"
-    ],
-    "winner": "red"
-  },
-  {
-    "date": "2026-12-15 00:00:00",
-    "team_red": [
       "BenjaminC",
       "Justin"
     ],
@@ -238,5 +226,17 @@
       "Moana"
     ],
     "winner": "red"
+  },
+  {
+    "date": "2026-12-15 00:00:00",
+    "team_red": [
+      "Jules",
+      "Roland"
+    ],
+    "team_blue": [
+      "ThéoM",
+      "Lily"
+    ],
+    "winner": "blue"
   }
 ]

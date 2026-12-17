@@ -1974,10 +1974,10 @@
     "player": "Lilou",
     "other": "EmmanuelP",
     "type": "opponent",
-    "matches": 25,
-    "wins": 16,
+    "matches": 26,
+    "wins": 17,
     "losses": 9,
-    "winrate": 64.0
+    "winrate": 65.4
   },
   {
     "player": "Paul",
@@ -2010,10 +2010,10 @@
     "player": "EmmanuelP",
     "other": "Lilou",
     "type": "opponent",
-    "matches": 25,
+    "matches": 26,
     "wins": 9,
-    "losses": 16,
-    "winrate": 36.0
+    "losses": 17,
+    "winrate": 34.6
   },
   {
     "player": "EmmanuelP",
@@ -2838,10 +2838,10 @@
     "player": "ThéoM",
     "other": "Lilou",
     "type": "opponent",
-    "matches": 61,
-    "wins": 37,
+    "matches": 62,
+    "wins": 38,
     "losses": 24,
-    "winrate": 60.7
+    "winrate": 61.3
   },
   {
     "player": "Lilou",
@@ -2856,10 +2856,10 @@
     "player": "Lilou",
     "other": "ThéoM",
     "type": "opponent",
-    "matches": 61,
+    "matches": 62,
     "wins": 24,
-    "losses": 37,
-    "winrate": 39.3
+    "losses": 38,
+    "winrate": 38.7
   },
   {
     "player": "Rémi",
@@ -3747,10 +3747,10 @@
     "player": "BenjaminC",
     "other": "BenjaminZ",
     "type": "opponent",
-    "matches": 16,
-    "wins": 10,
+    "matches": 17,
+    "wins": 11,
     "losses": 6,
-    "winrate": 62.5
+    "winrate": 64.7
   },
   {
     "player": "BenjaminZ",
@@ -3765,10 +3765,10 @@
     "player": "BenjaminZ",
     "other": "BenjaminC",
     "type": "opponent",
-    "matches": 16,
+    "matches": 17,
     "wins": 6,
-    "losses": 10,
-    "winrate": 37.5
+    "losses": 11,
+    "winrate": 35.3
   },
   {
     "player": "BenjaminZ",
@@ -4026,10 +4026,10 @@
     "player": "Jules",
     "other": "BenjaminZ",
     "type": "opponent",
-    "matches": 15,
-    "wins": 8,
+    "matches": 16,
+    "wins": 9,
     "losses": 7,
-    "winrate": 53.3
+    "winrate": 56.2
   },
   {
     "player": "BenjaminZ",
@@ -4053,10 +4053,10 @@
     "player": "BenjaminZ",
     "other": "Jules",
     "type": "opponent",
-    "matches": 15,
+    "matches": 16,
     "wins": 7,
-    "losses": 8,
-    "winrate": 46.7
+    "losses": 9,
+    "winrate": 43.8
   },
   {
     "player": "Roland",
@@ -5646,10 +5646,10 @@
     "player": "BenjaminZ",
     "other": "Joris",
     "type": "opponent",
-    "matches": 8,
+    "matches": 9,
     "wins": 7,
-    "losses": 1,
-    "winrate": 87.5
+    "losses": 2,
+    "winrate": 77.8
   },
   {
     "player": "Joris",
@@ -5664,10 +5664,10 @@
     "player": "Joris",
     "other": "BenjaminZ",
     "type": "opponent",
-    "matches": 8,
-    "wins": 1,
+    "matches": 9,
+    "wins": 2,
     "losses": 7,
-    "winrate": 12.5
+    "winrate": 22.2
   },
   {
     "player": "Joris",
@@ -5709,10 +5709,10 @@
     "player": "Joris",
     "other": "BenjaminC",
     "type": "teammate",
-    "matches": 14,
-    "wins": 5,
+    "matches": 15,
+    "wins": 6,
     "losses": 9,
-    "winrate": 35.7
+    "winrate": 40.0
   },
   {
     "player": "Joris",
@@ -5727,10 +5727,10 @@
     "player": "BenjaminC",
     "other": "Joris",
     "type": "teammate",
-    "matches": 14,
-    "wins": 5,
+    "matches": 15,
+    "wins": 6,
     "losses": 9,
-    "winrate": 35.7
+    "winrate": 40.0
   },
   {
     "player": "BenjaminC",
@@ -6069,10 +6069,10 @@
     "player": "PabloR",
     "other": "ThéoM",
     "type": "teammate",
-    "matches": 13,
-    "wins": 8,
+    "matches": 14,
+    "wins": 9,
     "losses": 5,
-    "winrate": 61.5
+    "winrate": 64.3
   },
   {
     "player": "PabloR",
@@ -6087,10 +6087,10 @@
     "player": "ThéoM",
     "other": "PabloR",
     "type": "teammate",
-    "matches": 13,
-    "wins": 8,
+    "matches": 14,
+    "wins": 9,
     "losses": 5,
-    "winrate": 61.5
+    "winrate": 64.3
   },
   {
     "player": "ThéoM",
@@ -6103,12 +6103,30 @@
   },
   {
     "player": "Moana",
+    "other": "BenjaminZ",
+    "type": "opponent",
+    "matches": 5,
+    "wins": 1,
+    "losses": 4,
+    "winrate": 20.0
+  },
+  {
+    "player": "Moana",
     "other": "PabloR",
     "type": "opponent",
     "matches": 16,
     "wins": 2,
     "losses": 14,
     "winrate": 12.5
+  },
+  {
+    "player": "BenjaminZ",
+    "other": "Moana",
+    "type": "opponent",
+    "matches": 5,
+    "wins": 4,
+    "losses": 1,
+    "winrate": 80.0
   },
   {
     "player": "PabloR",
@@ -6123,8 +6141,8 @@
     "player": "BenjaminC",
     "other": "Moana",
     "type": "opponent",
-    "matches": 8,
-    "wins": 8,
+    "matches": 9,
+    "wins": 9,
     "losses": 0,
     "winrate": 100.0
   },
@@ -6132,9 +6150,9 @@
     "player": "Moana",
     "other": "BenjaminC",
     "type": "opponent",
-    "matches": 8,
+    "matches": 9,
     "wins": 0,
-    "losses": 8,
+    "losses": 9,
     "winrate": 0.0
   },
   {
@@ -6222,10 +6240,10 @@
     "player": "Lilou",
     "other": "PabloR",
     "type": "opponent",
-    "matches": 13,
-    "wins": 7,
-    "losses": 6,
-    "winrate": 53.8
+    "matches": 15,
+    "wins": 8,
+    "losses": 7,
+    "winrate": 53.3
   },
   {
     "player": "PabloR",
@@ -6240,10 +6258,10 @@
     "player": "PabloR",
     "other": "Lilou",
     "type": "opponent",
-    "matches": 13,
-    "wins": 6,
-    "losses": 7,
-    "winrate": 46.2
+    "matches": 15,
+    "wins": 7,
+    "losses": 8,
+    "winrate": 46.7
   },
   {
     "player": "Rémi",
@@ -6267,10 +6285,10 @@
     "player": "Justin",
     "other": "ThéoM",
     "type": "opponent",
-    "matches": 11,
+    "matches": 12,
     "wins": 3,
-    "losses": 8,
-    "winrate": 27.3
+    "losses": 9,
+    "winrate": 25.0
   },
   {
     "player": "Justin",
@@ -6294,10 +6312,10 @@
     "player": "ThéoM",
     "other": "Justin",
     "type": "opponent",
-    "matches": 11,
-    "wins": 8,
+    "matches": 12,
+    "wins": 9,
     "losses": 3,
-    "winrate": 72.7
+    "winrate": 75.0
   },
   {
     "player": "BenjaminC",
@@ -6316,6 +6334,24 @@
     "wins": 11,
     "losses": 2,
     "winrate": 84.6
+  },
+  {
+    "player": "PabloR",
+    "other": "Justin",
+    "type": "opponent",
+    "matches": 6,
+    "wins": 4,
+    "losses": 2,
+    "winrate": 66.7
+  },
+  {
+    "player": "Justin",
+    "other": "PabloR",
+    "type": "opponent",
+    "matches": 6,
+    "wins": 2,
+    "losses": 4,
+    "winrate": 33.3
   },
   {
     "player": "Julia",

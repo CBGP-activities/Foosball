@@ -4752,6 +4752,30 @@
       {
         "date": "2026-12-17",
         "score": 12.919065174311609
+      },
+      {
+        "date": "2026-12-17",
+        "score": 12.919065174311609
+      },
+      {
+        "date": "2026-12-17",
+        "score": 12.919065174311609
+      },
+      {
+        "date": "2026-12-17",
+        "score": 12.919065174311609
+      },
+      {
+        "date": "2026-12-17",
+        "score": 12.919065174311609
+      },
+      {
+        "date": "2026-12-17",
+        "score": 12.919065174311609
+      },
+      {
+        "date": "2026-12-17",
+        "score": 12.919065174311609
       }
     ],
     "relations": [
@@ -9610,6 +9634,30 @@
       },
       {
         "date": "2026-12-16",
+        "score": 29.14963721760252
+      },
+      {
+        "date": "2026-12-17",
+        "score": 29.14963721760252
+      },
+      {
+        "date": "2026-12-17",
+        "score": 29.14963721760252
+      },
+      {
+        "date": "2026-12-17",
+        "score": 29.14963721760252
+      },
+      {
+        "date": "2026-12-17",
+        "score": 29.14963721760252
+      },
+      {
+        "date": "2026-12-17",
+        "score": 29.14963721760252
+      },
+      {
+        "date": "2026-12-17",
         "score": 29.14963721760252
       },
       {
@@ -14790,6 +14838,30 @@
       {
         "date": "2026-12-17",
         "score": 24.86489074217577
+      },
+      {
+        "date": "2026-12-17",
+        "score": 24.86489074217577
+      },
+      {
+        "date": "2026-12-17",
+        "score": 24.86489074217577
+      },
+      {
+        "date": "2026-12-17",
+        "score": 24.86489074217577
+      },
+      {
+        "date": "2026-12-17",
+        "score": 24.86489074217577
+      },
+      {
+        "date": "2026-12-17",
+        "score": 24.86489074217577
+      },
+      {
+        "date": "2026-12-17",
+        "score": 24.86489074217577
       }
     ],
     "relations": [
@@ -15168,17 +15240,17 @@
     "player": "Rémi",
     "stats": {
       "player": "Rémi",
-      "matches": 351,
-      "mu": 35.24838504994951,
-      "sigma": 1.0856057168187647,
-      "score": 31.99156789949322,
+      "matches": 355,
+      "mu": 35.25707392102426,
+      "sigma": 1.0840121259512425,
+      "score": 32.00503754317053,
       "first_match": "2026-01-26",
-      "last_match": "2026-12-16",
-      "days_since_last_match": 1,
-      "winrate_all_time": 0.7521367521367521,
-      "winrate_last_30_days": 0.7575757575757576,
+      "last_match": "2026-12-17",
+      "days_since_last_match": 0,
+      "winrate_all_time": 0.752112676056338,
+      "winrate_last_30_days": 0.7567567567567568,
       "worst_enemy": "Lily (53/118 44.9%)",
-      "best_teammate": "BenjaminC (12/12 100.0%)",
+      "best_teammate": "BenjaminC (13/13 100.0%)",
       "longest_win_streak": 11,
       "longest_loss_streak": 4,
       "highest_trueskill_score": 32.909769945261324,
@@ -19917,6 +19989,30 @@
       {
         "date": "2026-12-17",
         "score": 31.99156789949322
+      },
+      {
+        "date": "2026-12-17",
+        "score": 31.99156789949322
+      },
+      {
+        "date": "2026-12-17",
+        "score": 32.020372238401784
+      },
+      {
+        "date": "2026-12-17",
+        "score": 32.020372238401784
+      },
+      {
+        "date": "2026-12-17",
+        "score": 31.89895668010607
+      },
+      {
+        "date": "2026-12-17",
+        "score": 32.01092173710519
+      },
+      {
+        "date": "2026-12-17",
+        "score": 32.00503754317053
       }
     ],
     "relations": [
@@ -19987,10 +20083,10 @@
         "player": "Rémi",
         "other": "Julia",
         "type": "opponent",
-        "matches": 20,
-        "wins": 19,
+        "matches": 21,
+        "wins": 20,
         "losses": 1,
-        "winrate": 95.0
+        "winrate": 95.2
       },
       {
         "player": "Rémi",
@@ -20032,19 +20128,19 @@
         "player": "Rémi",
         "other": "Lilou",
         "type": "teammate",
-        "matches": 52,
-        "wins": 34,
-        "losses": 18,
-        "winrate": 65.4
+        "matches": 54,
+        "wins": 35,
+        "losses": 19,
+        "winrate": 64.8
       },
       {
         "player": "Rémi",
         "other": "Lilou",
         "type": "opponent",
-        "matches": 60,
-        "wins": 52,
+        "matches": 61,
+        "wins": 53,
         "losses": 8,
-        "winrate": 86.7
+        "winrate": 86.9
       },
       {
         "player": "Rémi",
@@ -20086,8 +20182,8 @@
         "player": "Rémi",
         "other": "BenjaminC",
         "type": "teammate",
-        "matches": 12,
-        "wins": 12,
+        "matches": 13,
+        "wins": 13,
         "losses": 0,
         "winrate": 100.0
       },
@@ -20095,10 +20191,10 @@
         "player": "Rémi",
         "other": "BenjaminC",
         "type": "opponent",
-        "matches": 54,
-        "wins": 38,
-        "losses": 16,
-        "winrate": 70.4
+        "matches": 56,
+        "wins": 39,
+        "losses": 17,
+        "winrate": 69.6
       },
       {
         "player": "Rémi",
@@ -20176,10 +20272,10 @@
         "player": "Rémi",
         "other": "BenjaminZ",
         "type": "opponent",
-        "matches": 29,
-        "wins": 26,
+        "matches": 31,
+        "wins": 28,
         "losses": 3,
-        "winrate": 89.7
+        "winrate": 90.3
       },
       {
         "player": "Rémi",
@@ -20248,10 +20344,10 @@
         "player": "Rémi",
         "other": "ThéoM",
         "type": "opponent",
-        "matches": 64,
-        "wins": 45,
-        "losses": 19,
-        "winrate": 70.3
+        "matches": 66,
+        "wins": 46,
+        "losses": 20,
+        "winrate": 69.7
       },
       {
         "player": "Rémi",
@@ -25036,6 +25132,30 @@
       {
         "date": "2026-12-17",
         "score": 11.553726094855774
+      },
+      {
+        "date": "2026-12-17",
+        "score": 11.553726094855774
+      },
+      {
+        "date": "2026-12-17",
+        "score": 11.553726094855774
+      },
+      {
+        "date": "2026-12-17",
+        "score": 11.553726094855774
+      },
+      {
+        "date": "2026-12-17",
+        "score": 11.553726094855774
+      },
+      {
+        "date": "2026-12-17",
+        "score": 11.553726094855774
+      },
+      {
+        "date": "2026-12-17",
+        "score": 11.553726094855774
       }
     ],
     "relations": [
@@ -25342,16 +25462,16 @@
     "player": "Lilou",
     "stats": {
       "player": "Lilou",
-      "matches": 388,
-      "mu": 20.54877753916936,
-      "sigma": 1.0317977915577998,
-      "score": 17.45338416449596,
+      "matches": 391,
+      "mu": 20.45641289296217,
+      "sigma": 1.03406476005079,
+      "score": 17.354218612809802,
       "first_match": "2026-01-27",
       "last_match": "2026-12-17",
       "days_since_last_match": 0,
-      "winrate_all_time": 0.42010309278350516,
-      "winrate_last_30_days": 0.5128205128205128,
-      "worst_enemy": "Rémi (52/60 86.7%)",
+      "winrate_all_time": 0.4194373401534527,
+      "winrate_last_30_days": 0.5,
+      "worst_enemy": "Rémi (53/61 86.9%)",
       "best_teammate": "Lily (34/50 68.0%)",
       "longest_win_streak": 7,
       "longest_loss_streak": 13,
@@ -30083,6 +30203,30 @@
       {
         "date": "2026-12-17",
         "score": 17.45338416449596
+      },
+      {
+        "date": "2026-12-17",
+        "score": 17.45338416449596
+      },
+      {
+        "date": "2026-12-17",
+        "score": 17.47763833624962
+      },
+      {
+        "date": "2026-12-17",
+        "score": 17.47763833624962
+      },
+      {
+        "date": "2026-12-17",
+        "score": 17.365574060427196
+      },
+      {
+        "date": "2026-12-17",
+        "score": 17.365574060427196
+      },
+      {
+        "date": "2026-12-17",
+        "score": 17.354218612809802
       }
     ],
     "relations": [
@@ -30153,10 +30297,10 @@
         "player": "Lilou",
         "other": "Julia",
         "type": "opponent",
-        "matches": 22,
-        "wins": 10,
+        "matches": 23,
+        "wins": 11,
         "losses": 12,
-        "winrate": 45.5
+        "winrate": 47.8
       },
       {
         "player": "Lilou",
@@ -30225,19 +30369,19 @@
         "player": "Lilou",
         "other": "Rémi",
         "type": "teammate",
-        "matches": 52,
-        "wins": 34,
-        "losses": 18,
-        "winrate": 65.4
+        "matches": 54,
+        "wins": 35,
+        "losses": 19,
+        "winrate": 64.8
       },
       {
         "player": "Lilou",
         "other": "Rémi",
         "type": "opponent",
-        "matches": 60,
+        "matches": 61,
         "wins": 8,
-        "losses": 52,
-        "winrate": 13.3
+        "losses": 53,
+        "winrate": 13.1
       },
       {
         "player": "Lilou",
@@ -30270,10 +30414,10 @@
         "player": "Lilou",
         "other": "BenjaminC",
         "type": "opponent",
-        "matches": 59,
+        "matches": 61,
         "wins": 24,
-        "losses": 35,
-        "winrate": 40.7
+        "losses": 37,
+        "winrate": 39.3
       },
       {
         "player": "Lilou",
@@ -30315,10 +30459,10 @@
         "player": "Lilou",
         "other": "BenjaminZ",
         "type": "teammate",
-        "matches": 15,
+        "matches": 16,
         "wins": 6,
-        "losses": 9,
-        "winrate": 40.0
+        "losses": 10,
+        "winrate": 37.5
       },
       {
         "player": "Lilou",
@@ -30351,10 +30495,10 @@
         "player": "Lilou",
         "other": "ThéoM",
         "type": "opponent",
-        "matches": 62,
-        "wins": 24,
-        "losses": 38,
-        "winrate": 38.7
+        "matches": 64,
+        "wins": 25,
+        "losses": 39,
+        "winrate": 39.1
       },
       {
         "player": "Lilou",
@@ -35194,6 +35338,30 @@
       },
       {
         "date": "2026-12-16",
+        "score": 19.067626320788918
+      },
+      {
+        "date": "2026-12-17",
+        "score": 19.067626320788918
+      },
+      {
+        "date": "2026-12-17",
+        "score": 19.067626320788918
+      },
+      {
+        "date": "2026-12-17",
+        "score": 19.067626320788918
+      },
+      {
+        "date": "2026-12-17",
+        "score": 19.067626320788918
+      },
+      {
+        "date": "2026-12-17",
+        "score": 19.067626320788918
+      },
+      {
+        "date": "2026-12-17",
         "score": 19.067626320788918
       },
       {
@@ -40359,6 +40527,30 @@
       {
         "date": "2026-12-17",
         "score": 26.146844715012787
+      },
+      {
+        "date": "2026-12-17",
+        "score": 26.146844715012787
+      },
+      {
+        "date": "2026-12-17",
+        "score": 26.146844715012787
+      },
+      {
+        "date": "2026-12-17",
+        "score": 26.146844715012787
+      },
+      {
+        "date": "2026-12-17",
+        "score": 26.146844715012787
+      },
+      {
+        "date": "2026-12-17",
+        "score": 26.146844715012787
+      },
+      {
+        "date": "2026-12-17",
+        "score": 26.146844715012787
       }
     ],
     "relations": [
@@ -40527,16 +40719,16 @@
     "player": "Julia",
     "stats": {
       "player": "Julia",
-      "matches": 144,
-      "mu": 18.417415867961168,
-      "sigma": 1.2671809356421524,
-      "score": 14.61587306103471,
+      "matches": 145,
+      "mu": 18.376260448717364,
+      "sigma": 1.265615098610691,
+      "score": 14.579415152885291,
       "first_match": "2026-01-27",
-      "last_match": "2026-12-16",
-      "days_since_last_match": 1,
-      "winrate_all_time": 0.3680555555555556,
-      "winrate_last_30_days": 0.35,
-      "worst_enemy": "Rémi (19/20 95.0%)",
+      "last_match": "2026-12-17",
+      "days_since_last_match": 0,
+      "winrate_all_time": 0.36551724137931035,
+      "winrate_last_30_days": 0.3333333333333333,
+      "worst_enemy": "Rémi (20/21 95.2%)",
       "best_teammate": "Rémi (6/8 75.0%)",
       "longest_win_streak": 4,
       "longest_loss_streak": 11,
@@ -45260,6 +45452,30 @@
       {
         "date": "2026-12-17",
         "score": 14.61587306103471
+      },
+      {
+        "date": "2026-12-17",
+        "score": 14.61587306103471
+      },
+      {
+        "date": "2026-12-17",
+        "score": 14.579415152885291
+      },
+      {
+        "date": "2026-12-17",
+        "score": 14.579415152885291
+      },
+      {
+        "date": "2026-12-17",
+        "score": 14.579415152885291
+      },
+      {
+        "date": "2026-12-17",
+        "score": 14.579415152885291
+      },
+      {
+        "date": "2026-12-17",
+        "score": 14.579415152885291
       }
     ],
     "relations": [
@@ -45294,10 +45510,10 @@
         "player": "Julia",
         "other": "Lilou",
         "type": "opponent",
-        "matches": 22,
+        "matches": 23,
         "wins": 12,
-        "losses": 10,
-        "winrate": 54.5
+        "losses": 11,
+        "winrate": 52.2
       },
       {
         "player": "Julia",
@@ -45330,10 +45546,10 @@
         "player": "Julia",
         "other": "Rémi",
         "type": "opponent",
-        "matches": 20,
+        "matches": 21,
         "wins": 1,
-        "losses": 19,
-        "winrate": 5.0
+        "losses": 20,
+        "winrate": 4.8
       },
       {
         "player": "Julia",
@@ -45474,10 +45690,10 @@
         "player": "Julia",
         "other": "ThéoM",
         "type": "teammate",
-        "matches": 13,
+        "matches": 14,
         "wins": 6,
-        "losses": 7,
-        "winrate": 46.2
+        "losses": 8,
+        "winrate": 42.9
       },
       {
         "player": "Julia",
@@ -50266,6 +50482,30 @@
       },
       {
         "date": "2026-12-16",
+        "score": 16.90326978204627
+      },
+      {
+        "date": "2026-12-17",
+        "score": 16.90326978204627
+      },
+      {
+        "date": "2026-12-17",
+        "score": 16.90326978204627
+      },
+      {
+        "date": "2026-12-17",
+        "score": 16.90326978204627
+      },
+      {
+        "date": "2026-12-17",
+        "score": 16.90326978204627
+      },
+      {
+        "date": "2026-12-17",
+        "score": 16.90326978204627
+      },
+      {
+        "date": "2026-12-17",
         "score": 16.90326978204627
       },
       {
@@ -55146,6 +55386,30 @@
       {
         "date": "2026-12-17",
         "score": 17.02906405111386
+      },
+      {
+        "date": "2026-12-17",
+        "score": 17.02906405111386
+      },
+      {
+        "date": "2026-12-17",
+        "score": 17.02906405111386
+      },
+      {
+        "date": "2026-12-17",
+        "score": 17.02906405111386
+      },
+      {
+        "date": "2026-12-17",
+        "score": 17.02906405111386
+      },
+      {
+        "date": "2026-12-17",
+        "score": 17.02906405111386
+      },
+      {
+        "date": "2026-12-17",
+        "score": 17.02906405111386
       }
     ],
     "relations": [
@@ -55506,17 +55770,17 @@
     "player": "BenjaminC",
     "stats": {
       "player": "BenjaminC",
-      "matches": 229,
-      "mu": 29.024210720006405,
-      "sigma": 1.0773780317588555,
-      "score": 25.792076624729837,
+      "matches": 233,
+      "mu": 29.195938353983053,
+      "sigma": 1.0736001862432263,
+      "score": 25.975137795253374,
       "first_match": "2026-01-28",
       "last_match": "2026-12-17",
       "days_since_last_match": 0,
-      "winrate_all_time": 0.6157205240174672,
-      "winrate_last_30_days": 0.6666666666666666,
-      "worst_enemy": "Rémi (38/54 70.4%)",
-      "best_teammate": "Rémi (12/12 100.0%)",
+      "winrate_all_time": 0.6180257510729614,
+      "winrate_last_30_days": 0.671875,
+      "worst_enemy": "Rémi (39/56 69.6%)",
+      "best_teammate": "Rémi (13/13 100.0%)",
       "longest_win_streak": 10,
       "longest_loss_streak": 4,
       "highest_trueskill_score": 26.265039931538496,
@@ -60203,6 +60467,30 @@
       {
         "date": "2026-12-17",
         "score": 25.792076624729837
+      },
+      {
+        "date": "2026-12-17",
+        "score": 25.94413919349511
+      },
+      {
+        "date": "2026-12-17",
+        "score": 25.94413919349511
+      },
+      {
+        "date": "2026-12-17",
+        "score": 25.94413919349511
+      },
+      {
+        "date": "2026-12-17",
+        "score": 26.079017176817914
+      },
+      {
+        "date": "2026-12-17",
+        "score": 25.98119840978646
+      },
+      {
+        "date": "2026-12-17",
+        "score": 25.975137795253374
       }
     ],
     "relations": [
@@ -60273,8 +60561,8 @@
         "player": "BenjaminC",
         "other": "Rémi",
         "type": "teammate",
-        "matches": 12,
-        "wins": 12,
+        "matches": 13,
+        "wins": 13,
         "losses": 0,
         "winrate": 100.0
       },
@@ -60282,10 +60570,10 @@
         "player": "BenjaminC",
         "other": "Rémi",
         "type": "opponent",
-        "matches": 54,
-        "wins": 16,
-        "losses": 38,
-        "winrate": 29.6
+        "matches": 56,
+        "wins": 17,
+        "losses": 39,
+        "winrate": 30.4
       },
       {
         "player": "BenjaminC",
@@ -60300,10 +60588,10 @@
         "player": "BenjaminC",
         "other": "Lilou",
         "type": "opponent",
-        "matches": 59,
-        "wins": 35,
+        "matches": 61,
+        "wins": 37,
         "losses": 24,
-        "winrate": 59.3
+        "winrate": 60.7
       },
       {
         "player": "BenjaminC",
@@ -60372,19 +60660,19 @@
         "player": "BenjaminC",
         "other": "ThéoM",
         "type": "teammate",
-        "matches": 25,
-        "wins": 16,
+        "matches": 26,
+        "wins": 17,
         "losses": 9,
-        "winrate": 64.0
+        "winrate": 65.4
       },
       {
         "player": "BenjaminC",
         "other": "ThéoM",
         "type": "opponent",
-        "matches": 59,
-        "wins": 36,
+        "matches": 60,
+        "wins": 37,
         "losses": 23,
-        "winrate": 61.0
+        "winrate": 61.7
       },
       {
         "player": "BenjaminC",
@@ -60408,19 +60696,19 @@
         "player": "BenjaminC",
         "other": "BenjaminZ",
         "type": "teammate",
-        "matches": 9,
+        "matches": 10,
         "wins": 4,
-        "losses": 5,
-        "winrate": 44.4
+        "losses": 6,
+        "winrate": 40.0
       },
       {
         "player": "BenjaminC",
         "other": "BenjaminZ",
         "type": "opponent",
-        "matches": 17,
-        "wins": 11,
+        "matches": 18,
+        "wins": 12,
         "losses": 6,
-        "winrate": 64.7
+        "winrate": 66.7
       },
       {
         "player": "BenjaminC",
@@ -60444,10 +60732,10 @@
         "player": "BenjaminC",
         "other": "Joris",
         "type": "teammate",
-        "matches": 15,
-        "wins": 6,
+        "matches": 16,
+        "wins": 7,
         "losses": 9,
-        "winrate": 40.0
+        "winrate": 43.8
       },
       {
         "player": "BenjaminC",
@@ -60507,10 +60795,10 @@
         "player": "BenjaminC",
         "other": "Justin",
         "type": "opponent",
-        "matches": 13,
+        "matches": 14,
         "wins": 11,
-        "losses": 2,
-        "winrate": 84.6
+        "losses": 3,
+        "winrate": 78.6
       }
     ]
   },
@@ -65187,6 +65475,30 @@
       {
         "date": "2026-12-17",
         "score": 17.558724607095296
+      },
+      {
+        "date": "2026-12-17",
+        "score": 17.558724607095296
+      },
+      {
+        "date": "2026-12-17",
+        "score": 17.558724607095296
+      },
+      {
+        "date": "2026-12-17",
+        "score": 17.558724607095296
+      },
+      {
+        "date": "2026-12-17",
+        "score": 17.558724607095296
+      },
+      {
+        "date": "2026-12-17",
+        "score": 17.558724607095296
+      },
+      {
+        "date": "2026-12-17",
+        "score": 17.558724607095296
       }
     ],
     "relations": [
@@ -69819,6 +70131,30 @@
       },
       {
         "date": "2026-12-16",
+        "score": 19.16046835745481
+      },
+      {
+        "date": "2026-12-17",
+        "score": 19.16046835745481
+      },
+      {
+        "date": "2026-12-17",
+        "score": 19.16046835745481
+      },
+      {
+        "date": "2026-12-17",
+        "score": 19.16046835745481
+      },
+      {
+        "date": "2026-12-17",
+        "score": 19.16046835745481
+      },
+      {
+        "date": "2026-12-17",
+        "score": 19.16046835745481
+      },
+      {
+        "date": "2026-12-17",
         "score": 19.16046835745481
       },
       {
@@ -74583,6 +74919,30 @@
       {
         "date": "2026-12-17",
         "score": 15.516051655266507
+      },
+      {
+        "date": "2026-12-17",
+        "score": 15.516051655266507
+      },
+      {
+        "date": "2026-12-17",
+        "score": 15.516051655266507
+      },
+      {
+        "date": "2026-12-17",
+        "score": 15.516051655266507
+      },
+      {
+        "date": "2026-12-17",
+        "score": 15.516051655266507
+      },
+      {
+        "date": "2026-12-17",
+        "score": 15.516051655266507
+      },
+      {
+        "date": "2026-12-17",
+        "score": 15.516051655266507
       }
     ],
     "relations": [
@@ -79317,6 +79677,30 @@
       },
       {
         "date": "2026-12-16",
+        "score": 15.671857489034375
+      },
+      {
+        "date": "2026-12-17",
+        "score": 15.671857489034375
+      },
+      {
+        "date": "2026-12-17",
+        "score": 15.671857489034375
+      },
+      {
+        "date": "2026-12-17",
+        "score": 15.671857489034375
+      },
+      {
+        "date": "2026-12-17",
+        "score": 15.671857489034375
+      },
+      {
+        "date": "2026-12-17",
+        "score": 15.671857489034375
+      },
+      {
+        "date": "2026-12-17",
         "score": 15.671857489034375
       },
       {
@@ -84241,6 +84625,30 @@
       {
         "date": "2026-12-17",
         "score": 14.456342521970065
+      },
+      {
+        "date": "2026-12-17",
+        "score": 14.456342521970065
+      },
+      {
+        "date": "2026-12-17",
+        "score": 14.456342521970065
+      },
+      {
+        "date": "2026-12-17",
+        "score": 14.456342521970065
+      },
+      {
+        "date": "2026-12-17",
+        "score": 14.456342521970065
+      },
+      {
+        "date": "2026-12-17",
+        "score": 14.456342521970065
+      },
+      {
+        "date": "2026-12-17",
+        "score": 14.456342521970065
       }
     ],
     "relations": [
@@ -84484,16 +84892,16 @@
     "player": "ThéoM",
     "stats": {
       "player": "ThéoM",
-      "matches": 389,
-      "mu": 26.136809540826157,
-      "sigma": 1.0408084992245674,
-      "score": 23.014384043152454,
+      "matches": 393,
+      "mu": 25.99281552188577,
+      "sigma": 1.0369811568470961,
+      "score": 22.88187205134448,
       "first_match": "2026-02-04",
       "last_match": "2026-12-17",
       "days_since_last_match": 0,
-      "winrate_all_time": 0.5809768637532133,
-      "winrate_last_30_days": 0.6785714285714286,
-      "worst_enemy": "Rémi (45/64 70.3%)",
+      "winrate_all_time": 0.5776081424936387,
+      "winrate_last_30_days": 0.65,
+      "worst_enemy": "Rémi (46/66 69.7%)",
       "best_teammate": "Roland (36/45 80.0%)",
       "longest_win_streak": 11,
       "longest_loss_streak": 7,
@@ -89049,6 +89457,30 @@
       {
         "date": "2026-12-17",
         "score": 23.014384043152454
+      },
+      {
+        "date": "2026-12-17",
+        "score": 22.882900274632295
+      },
+      {
+        "date": "2026-12-17",
+        "score": 22.852291591966576
+      },
+      {
+        "date": "2026-12-17",
+        "score": 22.757436021794227
+      },
+      {
+        "date": "2026-12-17",
+        "score": 22.88187205134448
+      },
+      {
+        "date": "2026-12-17",
+        "score": 22.88187205134448
+      },
+      {
+        "date": "2026-12-17",
+        "score": 22.88187205134448
       }
     ],
     "relations": [
@@ -89173,10 +89605,10 @@
         "player": "ThéoM",
         "other": "Lilou",
         "type": "opponent",
-        "matches": 62,
-        "wins": 38,
-        "losses": 24,
-        "winrate": 61.3
+        "matches": 64,
+        "wins": 39,
+        "losses": 25,
+        "winrate": 60.9
       },
       {
         "player": "ThéoM",
@@ -89191,28 +89623,28 @@
         "player": "ThéoM",
         "other": "EmmanuelP",
         "type": "opponent",
-        "matches": 22,
+        "matches": 23,
         "wins": 13,
-        "losses": 9,
-        "winrate": 59.1
+        "losses": 10,
+        "winrate": 56.5
       },
       {
         "player": "ThéoM",
         "other": "BenjaminC",
         "type": "teammate",
-        "matches": 25,
-        "wins": 16,
+        "matches": 26,
+        "wins": 17,
         "losses": 9,
-        "winrate": 64.0
+        "winrate": 65.4
       },
       {
         "player": "ThéoM",
         "other": "BenjaminC",
         "type": "opponent",
-        "matches": 59,
+        "matches": 60,
         "wins": 23,
-        "losses": 36,
-        "winrate": 39.0
+        "losses": 37,
+        "winrate": 38.3
       },
       {
         "player": "ThéoM",
@@ -89254,10 +89686,10 @@
         "player": "ThéoM",
         "other": "Rémi",
         "type": "opponent",
-        "matches": 64,
-        "wins": 19,
-        "losses": 45,
-        "winrate": 29.7
+        "matches": 66,
+        "wins": 20,
+        "losses": 46,
+        "winrate": 30.3
       },
       {
         "player": "ThéoM",
@@ -89272,10 +89704,10 @@
         "player": "ThéoM",
         "other": "BenjaminZ",
         "type": "opponent",
-        "matches": 52,
+        "matches": 53,
         "wins": 36,
-        "losses": 16,
-        "winrate": 69.2
+        "losses": 17,
+        "winrate": 67.9
       },
       {
         "player": "ThéoM",
@@ -89299,10 +89731,10 @@
         "player": "ThéoM",
         "other": "Julia",
         "type": "teammate",
-        "matches": 13,
+        "matches": 14,
         "wins": 6,
-        "losses": 7,
-        "winrate": 46.2
+        "losses": 8,
+        "winrate": 42.9
       },
       {
         "player": "ThéoM",
@@ -89380,10 +89812,10 @@
         "player": "ThéoM",
         "other": "Joris",
         "type": "opponent",
-        "matches": 24,
+        "matches": 25,
         "wins": 22,
-        "losses": 2,
-        "winrate": 91.7
+        "losses": 3,
+        "winrate": 88.0
       },
       {
         "player": "ThéoM",
@@ -89411,6 +89843,15 @@
         "wins": 9,
         "losses": 1,
         "winrate": 90.0
+      },
+      {
+        "player": "ThéoM",
+        "other": "Justin",
+        "type": "teammate",
+        "matches": 5,
+        "wins": 2,
+        "losses": 3,
+        "winrate": 40.0
       },
       {
         "player": "ThéoM",
@@ -89461,15 +89902,15 @@
     "player": "EmmanuelP",
     "stats": {
       "player": "EmmanuelP",
-      "matches": 158,
-      "mu": 22.885929260134986,
-      "sigma": 1.1642527340150268,
-      "score": 19.393171058089905,
+      "matches": 159,
+      "mu": 23.009820344084297,
+      "sigma": 1.160615269806146,
+      "score": 19.52797453466586,
       "first_match": "2026-02-04",
       "last_match": "2026-12-17",
       "days_since_last_match": 0,
-      "winrate_all_time": 0.46835443037974683,
-      "winrate_last_30_days": 0.46153846153846156,
+      "winrate_all_time": 0.4716981132075472,
+      "winrate_last_30_days": 0.48148148148148145,
       "worst_enemy": "Sabine (4/5 80.0%)",
       "best_teammate": "Rémi (13/17 76.5%)",
       "longest_win_streak": 4,
@@ -94018,6 +94459,30 @@
       {
         "date": "2026-12-17",
         "score": 19.393171058089905
+      },
+      {
+        "date": "2026-12-17",
+        "score": 19.393171058089905
+      },
+      {
+        "date": "2026-12-17",
+        "score": 19.393171058089905
+      },
+      {
+        "date": "2026-12-17",
+        "score": 19.52797453466586
+      },
+      {
+        "date": "2026-12-17",
+        "score": 19.52797453466586
+      },
+      {
+        "date": "2026-12-17",
+        "score": 19.52797453466586
+      },
+      {
+        "date": "2026-12-17",
+        "score": 19.52797453466586
       }
     ],
     "relations": [
@@ -94223,10 +94688,10 @@
         "player": "EmmanuelP",
         "other": "ThéoM",
         "type": "opponent",
-        "matches": 22,
-        "wins": 9,
+        "matches": 23,
+        "wins": 10,
         "losses": 13,
-        "winrate": 40.9
+        "winrate": 43.5
       },
       {
         "player": "EmmanuelP",
@@ -94259,10 +94724,10 @@
         "player": "EmmanuelP",
         "other": "BenjaminZ",
         "type": "teammate",
-        "matches": 5,
-        "wins": 2,
+        "matches": 6,
+        "wins": 3,
         "losses": 3,
-        "winrate": 40.0
+        "winrate": 50.0
       },
       {
         "player": "EmmanuelP",
@@ -94299,6 +94764,15 @@
         "wins": 11,
         "losses": 3,
         "winrate": 78.6
+      },
+      {
+        "player": "EmmanuelP",
+        "other": "Justin",
+        "type": "opponent",
+        "matches": 5,
+        "wins": 1,
+        "losses": 4,
+        "winrate": 20.0
       }
     ]
   },
@@ -94330,16 +94804,16 @@
     "player": "BenjaminZ",
     "stats": {
       "player": "BenjaminZ",
-      "matches": 221,
-      "mu": 21.601069506252806,
-      "sigma": 1.1084606010158558,
-      "score": 18.27568770320524,
+      "matches": 224,
+      "mu": 21.60072861606208,
+      "sigma": 1.1060831865583234,
+      "score": 18.28247905638711,
       "first_match": "2026-02-05",
       "last_match": "2026-12-17",
       "days_since_last_match": 0,
-      "winrate_all_time": 0.38009049773755654,
-      "winrate_last_30_days": 0.42857142857142855,
-      "worst_enemy": "Rémi (26/29 89.7%)",
+      "winrate_all_time": 0.3794642857142857,
+      "winrate_last_30_days": 0.41935483870967744,
+      "worst_enemy": "Rémi (28/31 90.3%)",
       "best_teammate": "Rémi (11/15 73.3%)",
       "longest_win_streak": 7,
       "longest_loss_streak": 17,
@@ -98839,6 +99313,30 @@
       {
         "date": "2026-12-17",
         "score": 18.27568770320524
+      },
+      {
+        "date": "2026-12-17",
+        "score": 18.27568770320524
+      },
+      {
+        "date": "2026-12-17",
+        "score": 18.27568770320524
+      },
+      {
+        "date": "2026-12-17",
+        "score": 18.39580238416229
+      },
+      {
+        "date": "2026-12-17",
+        "score": 18.39580238416229
+      },
+      {
+        "date": "2026-12-17",
+        "score": 18.29327543340175
+      },
+      {
+        "date": "2026-12-17",
+        "score": 18.28247905638711
       }
     ],
     "relations": [
@@ -98873,19 +99371,19 @@
         "player": "BenjaminZ",
         "other": "Rémi",
         "type": "opponent",
-        "matches": 29,
+        "matches": 31,
         "wins": 3,
-        "losses": 26,
-        "winrate": 10.3
+        "losses": 28,
+        "winrate": 9.7
       },
       {
         "player": "BenjaminZ",
         "other": "Lilou",
         "type": "teammate",
-        "matches": 15,
+        "matches": 16,
         "wins": 6,
-        "losses": 9,
-        "winrate": 40.0
+        "losses": 10,
+        "winrate": 37.5
       },
       {
         "player": "BenjaminZ",
@@ -98945,19 +99443,19 @@
         "player": "BenjaminZ",
         "other": "BenjaminC",
         "type": "teammate",
-        "matches": 9,
+        "matches": 10,
         "wins": 4,
-        "losses": 5,
-        "winrate": 44.4
+        "losses": 6,
+        "winrate": 40.0
       },
       {
         "player": "BenjaminZ",
         "other": "BenjaminC",
         "type": "opponent",
-        "matches": 17,
+        "matches": 18,
         "wins": 6,
-        "losses": 11,
-        "winrate": 35.3
+        "losses": 12,
+        "winrate": 33.3
       },
       {
         "player": "BenjaminZ",
@@ -98999,10 +99497,10 @@
         "player": "BenjaminZ",
         "other": "ThéoM",
         "type": "opponent",
-        "matches": 52,
-        "wins": 16,
+        "matches": 53,
+        "wins": 17,
         "losses": 36,
-        "winrate": 30.8
+        "winrate": 32.1
       },
       {
         "player": "BenjaminZ",
@@ -99053,10 +99551,10 @@
         "player": "BenjaminZ",
         "other": "EmmanuelP",
         "type": "teammate",
-        "matches": 5,
-        "wins": 2,
+        "matches": 6,
+        "wins": 3,
         "losses": 3,
-        "winrate": 40.0
+        "winrate": 50.0
       },
       {
         "player": "BenjaminZ",
@@ -99174,6 +99672,15 @@
         "wins": 4,
         "losses": 1,
         "winrate": 80.0
+      },
+      {
+        "player": "BenjaminZ",
+        "other": "Justin",
+        "type": "opponent",
+        "matches": 6,
+        "wins": 3,
+        "losses": 3,
+        "winrate": 50.0
       }
     ]
   },
@@ -103654,6 +104161,30 @@
       {
         "date": "2026-12-17",
         "score": 10.748007678011483
+      },
+      {
+        "date": "2026-12-17",
+        "score": 10.748007678011483
+      },
+      {
+        "date": "2026-12-17",
+        "score": 10.748007678011483
+      },
+      {
+        "date": "2026-12-17",
+        "score": 10.748007678011483
+      },
+      {
+        "date": "2026-12-17",
+        "score": 10.748007678011483
+      },
+      {
+        "date": "2026-12-17",
+        "score": 10.748007678011483
+      },
+      {
+        "date": "2026-12-17",
+        "score": 10.748007678011483
       }
     ],
     "relations": [
@@ -107977,6 +108508,30 @@
       {
         "date": "2026-12-17",
         "score": 16.57573654250824
+      },
+      {
+        "date": "2026-12-17",
+        "score": 16.57573654250824
+      },
+      {
+        "date": "2026-12-17",
+        "score": 16.57573654250824
+      },
+      {
+        "date": "2026-12-17",
+        "score": 16.57573654250824
+      },
+      {
+        "date": "2026-12-17",
+        "score": 16.57573654250824
+      },
+      {
+        "date": "2026-12-17",
+        "score": 16.57573654250824
+      },
+      {
+        "date": "2026-12-17",
+        "score": 16.57573654250824
       }
     ],
     "relations": [
@@ -108067,7 +108622,7 @@
       "longest_loss_streak": 10,
       "highest_trueskill_score": 8.319123944072995,
       "ranking_eligible": true,
-      "rank": 27.0
+      "rank": 28.0
     },
     "history": [
       {
@@ -111925,6 +112480,30 @@
       {
         "date": "2026-12-17",
         "score": 7.64398342975782
+      },
+      {
+        "date": "2026-12-17",
+        "score": 7.64398342975782
+      },
+      {
+        "date": "2026-12-17",
+        "score": 7.64398342975782
+      },
+      {
+        "date": "2026-12-17",
+        "score": 7.64398342975782
+      },
+      {
+        "date": "2026-12-17",
+        "score": 7.64398342975782
+      },
+      {
+        "date": "2026-12-17",
+        "score": 7.64398342975782
+      },
+      {
+        "date": "2026-12-17",
+        "score": 7.64398342975782
       }
     ],
     "relations": [
@@ -115360,6 +115939,30 @@
       {
         "date": "2026-12-17",
         "score": 19.014650466769247
+      },
+      {
+        "date": "2026-12-17",
+        "score": 19.014650466769247
+      },
+      {
+        "date": "2026-12-17",
+        "score": 19.014650466769247
+      },
+      {
+        "date": "2026-12-17",
+        "score": 19.014650466769247
+      },
+      {
+        "date": "2026-12-17",
+        "score": 19.014650466769247
+      },
+      {
+        "date": "2026-12-17",
+        "score": 19.014650466769247
+      },
+      {
+        "date": "2026-12-17",
+        "score": 19.014650466769247
       }
     ],
     "relations": [
@@ -115648,15 +116251,15 @@
     "player": "Joris",
     "stats": {
       "player": "Joris",
-      "matches": 106,
-      "mu": 14.483597206825626,
-      "sigma": 1.461891225099534,
-      "score": 10.097923531527025,
+      "matches": 107,
+      "mu": 14.75103088442349,
+      "sigma": 1.450909539216825,
+      "score": 10.398302266773015,
       "first_match": "2026-09-16",
       "last_match": "2026-12-17",
       "days_since_last_match": 0,
-      "winrate_all_time": 0.2358490566037736,
-      "winrate_last_30_days": 0.29411764705882354,
+      "winrate_all_time": 0.24299065420560748,
+      "winrate_last_30_days": 0.3142857142857143,
       "worst_enemy": "Rémi (14/14 100.0%)",
       "best_teammate": "Roland (4/6 66.7%)",
       "longest_win_streak": 3,
@@ -117741,6 +118344,30 @@
       {
         "date": "2026-12-17",
         "score": 10.097923531527025
+      },
+      {
+        "date": "2026-12-17",
+        "score": 10.398302266773015
+      },
+      {
+        "date": "2026-12-17",
+        "score": 10.398302266773015
+      },
+      {
+        "date": "2026-12-17",
+        "score": 10.398302266773015
+      },
+      {
+        "date": "2026-12-17",
+        "score": 10.398302266773015
+      },
+      {
+        "date": "2026-12-17",
+        "score": 10.398302266773015
+      },
+      {
+        "date": "2026-12-17",
+        "score": 10.398302266773015
       }
     ],
     "relations": [
@@ -117865,10 +118492,10 @@
         "player": "Joris",
         "other": "ThéoM",
         "type": "opponent",
-        "matches": 24,
-        "wins": 2,
+        "matches": 25,
+        "wins": 3,
         "losses": 22,
-        "winrate": 8.3
+        "winrate": 12.0
       },
       {
         "player": "Joris",
@@ -117946,10 +118573,10 @@
         "player": "Joris",
         "other": "BenjaminC",
         "type": "teammate",
-        "matches": 15,
-        "wins": 6,
+        "matches": 16,
+        "wins": 7,
         "losses": 9,
-        "winrate": 40.0
+        "winrate": 43.8
       },
       {
         "player": "Joris",
@@ -119806,6 +120433,30 @@
       {
         "date": "2026-12-17",
         "score": 15.138843232162177
+      },
+      {
+        "date": "2026-12-17",
+        "score": 15.138843232162177
+      },
+      {
+        "date": "2026-12-17",
+        "score": 15.138843232162177
+      },
+      {
+        "date": "2026-12-17",
+        "score": 15.138843232162177
+      },
+      {
+        "date": "2026-12-17",
+        "score": 15.138843232162177
+      },
+      {
+        "date": "2026-12-17",
+        "score": 15.138843232162177
+      },
+      {
+        "date": "2026-12-17",
+        "score": 15.138843232162177
       }
     ],
     "relations": [
@@ -120037,7 +120688,7 @@
       "longest_loss_streak": 15,
       "highest_trueskill_score": 2.1895999331444678,
       "ranking_eligible": true,
-      "rank": 28.0
+      "rank": 29.0
     },
     "history": [
       {
@@ -121735,6 +122386,30 @@
       {
         "date": "2026-12-17",
         "score": 2.1895999331444678
+      },
+      {
+        "date": "2026-12-17",
+        "score": 2.1895999331444678
+      },
+      {
+        "date": "2026-12-17",
+        "score": 2.1895999331444678
+      },
+      {
+        "date": "2026-12-17",
+        "score": 2.1895999331444678
+      },
+      {
+        "date": "2026-12-17",
+        "score": 2.1895999331444678
+      },
+      {
+        "date": "2026-12-17",
+        "score": 2.1895999331444678
+      },
+      {
+        "date": "2026-12-17",
+        "score": 2.1895999331444678
       }
     ],
     "relations": [
@@ -121825,44 +122500,1673 @@
     "player": "AnnaL",
     "stats": {
       "player": "AnnaL",
-      "matches": 9,
-      "mu": 21.265422959632147,
-      "sigma": 3.6184863110196024,
-      "score": 10.40996402657334,
+      "matches": 10,
+      "mu": 19.631388534419745,
+      "sigma": 3.412763058541321,
+      "score": 9.393099358795782,
       "first_match": "2026-10-09",
       "last_match": "2026-12-17",
       "days_since_last_match": 0,
-      "winrate_all_time": 0.3333333333333333,
+      "winrate_all_time": 0.3,
       "winrate_last_30_days": 0.0,
       "worst_enemy": null,
       "best_teammate": null,
       "longest_win_streak": 2,
-      "longest_loss_streak": 3,
+      "longest_loss_streak": 4,
       "highest_trueskill_score": 16.889389248720654,
-      "ranking_eligible": false,
-      "rank": null
+      "ranking_eligible": true,
+      "rank": 27.0
     },
-    "history": [],
+    "history": [
+      {
+        "date": "2026-10-09",
+        "score": 0.33617519173925814
+      },
+      {
+        "date": "2026-10-09",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-09",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-09",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-12",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-12",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-12",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-12",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-12",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-12",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-13",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-13",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-13",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-13",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-13",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-13",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-13",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-13",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-13",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-13",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-13",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-13",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-14",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-14",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-14",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-14",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-14",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-14",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-15",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-15",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-15",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-15",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-15",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-15",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-15",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-15",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-15",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-16",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-16",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-16",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-16",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-16",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-16",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-16",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-16",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-16",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-16",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-16",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-16",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-19",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-19",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-19",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-19",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-19",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-19",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-19",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-20",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-20",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-20",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-20",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-20",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-21",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-21",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-21",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-21",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-21",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-21",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-21",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-21",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-21",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-21",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-21",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-22",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-22",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-22",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-22",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-22",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-22",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-22",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-23",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-23",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-23",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-23",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-23",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-23",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-23",
+        "score": 16.287914358774355
+      },
+      {
+        "date": "2026-10-23",
+        "score": 14.05723939235222
+      },
+      {
+        "date": "2026-10-23",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-23",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-23",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-26",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-26",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-26",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-26",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-26",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-26",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-26",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-26",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-26",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-26",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-27",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-27",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-27",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-27",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-27",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-27",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-27",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-28",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-28",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-28",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-28",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-29",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-29",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-29",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-29",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-29",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-29",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-29",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-29",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-29",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-29",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-29",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-30",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-30",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-30",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-30",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-30",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-30",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-30",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-30",
+        "score": 14.156478352714796
+      },
+      {
+        "date": "2026-10-30",
+        "score": 16.16086035647639
+      },
+      {
+        "date": "2026-10-30",
+        "score": 16.16086035647639
+      },
+      {
+        "date": "2026-10-30",
+        "score": 16.16086035647639
+      },
+      {
+        "date": "2026-10-30",
+        "score": 16.16086035647639
+      },
+      {
+        "date": "2026-10-30",
+        "score": 16.16086035647639
+      },
+      {
+        "date": "2026-10-30",
+        "score": 16.16086035647639
+      },
+      {
+        "date": "2026-10-30",
+        "score": 16.16086035647639
+      },
+      {
+        "date": "2026-11-02",
+        "score": 16.16086035647639
+      },
+      {
+        "date": "2026-11-02",
+        "score": 16.16086035647639
+      },
+      {
+        "date": "2026-11-02",
+        "score": 16.16086035647639
+      },
+      {
+        "date": "2026-11-02",
+        "score": 16.16086035647639
+      },
+      {
+        "date": "2026-11-02",
+        "score": 16.16086035647639
+      },
+      {
+        "date": "2026-11-02",
+        "score": 16.16086035647639
+      },
+      {
+        "date": "2026-11-02",
+        "score": 16.16086035647639
+      },
+      {
+        "date": "2026-11-02",
+        "score": 16.16086035647639
+      },
+      {
+        "date": "2026-11-02",
+        "score": 16.16086035647639
+      },
+      {
+        "date": "2026-11-02",
+        "score": 16.16086035647639
+      },
+      {
+        "date": "2026-11-02",
+        "score": 16.16086035647639
+      },
+      {
+        "date": "2026-11-02",
+        "score": 16.16086035647639
+      },
+      {
+        "date": "2026-11-02",
+        "score": 16.16086035647639
+      },
+      {
+        "date": "2026-11-03",
+        "score": 16.889389248720654
+      },
+      {
+        "date": "2026-11-03",
+        "score": 16.889389248720654
+      },
+      {
+        "date": "2026-11-03",
+        "score": 16.889389248720654
+      },
+      {
+        "date": "2026-11-03",
+        "score": 16.889389248720654
+      },
+      {
+        "date": "2026-11-03",
+        "score": 16.889389248720654
+      },
+      {
+        "date": "2026-11-03",
+        "score": 16.889389248720654
+      },
+      {
+        "date": "2026-11-03",
+        "score": 16.889389248720654
+      },
+      {
+        "date": "2026-11-03",
+        "score": 16.889389248720654
+      },
+      {
+        "date": "2026-11-03",
+        "score": 16.889389248720654
+      },
+      {
+        "date": "2026-11-03",
+        "score": 16.889389248720654
+      },
+      {
+        "date": "2026-11-04",
+        "score": 16.889389248720654
+      },
+      {
+        "date": "2026-11-04",
+        "score": 16.889389248720654
+      },
+      {
+        "date": "2026-11-04",
+        "score": 16.889389248720654
+      },
+      {
+        "date": "2026-11-04",
+        "score": 16.889389248720654
+      },
+      {
+        "date": "2026-11-04",
+        "score": 16.889389248720654
+      },
+      {
+        "date": "2026-11-04",
+        "score": 16.889389248720654
+      },
+      {
+        "date": "2026-11-05",
+        "score": 14.805753403466085
+      },
+      {
+        "date": "2026-11-05",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-05",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-05",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-05",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-05",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-05",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-05",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-05",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-05",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-06",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-06",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-06",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-06",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-06",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-06",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-06",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-06",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-06",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-06",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-06",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-06",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-06",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-06",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-06",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-06",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-06",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-06",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-06",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-06",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-06",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-06",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-06",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-06",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-06",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-06",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-06",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-06",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-06",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-07",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-09",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-09",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-09",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-09",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-09",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-09",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-10",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-10",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-10",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-10",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-10",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-10",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-10",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-10",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-10",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-10",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-10",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-10",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-10",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-10",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-12",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-12",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-12",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-12",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-12",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-12",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-12",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-12",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-12",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-12",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-12",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-16",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-16",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-16",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-16",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-16",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-16",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-17",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-17",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-17",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-17",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-17",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-17",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-18",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-18",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-18",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-18",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-18",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-19",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-19",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-19",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-19",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-19",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-19",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-19",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-20",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-20",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-20",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-20",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-20",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-20",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-20",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-20",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-20",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-20",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-23",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-23",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-23",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-23",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-23",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-23",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-23",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-23",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-24",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-24",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-24",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-24",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-24",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-24",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-24",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-25",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-25",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-25",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-25",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-25",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-25",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-26",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-26",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-26",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-26",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-26",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-26",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-26",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-26",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-26",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-26",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-26",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-27",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-27",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-27",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-30",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-30",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-30",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-11-30",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-01",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-01",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-01",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-01",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-01",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-02",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-02",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-02",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-02",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-03",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-03",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-03",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-03",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-03",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-03",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-03",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-03",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-04",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-04",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-04",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-04",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-04",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-04",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-04",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-04",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-07",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-07",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-07",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-07",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-07",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-08",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-08",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-08",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-08",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-08",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-08",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-08",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-08",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-08",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-08",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-09",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-09",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-09",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-09",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-09",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-10",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-10",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-10",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-10",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-10",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-11",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-11",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-11",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-11",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-11",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-11",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-11",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-11",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-11",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-11",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-11",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-11",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-14",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-14",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-14",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-14",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-14",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-14",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-14",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-14",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-14",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-14",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-15",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-15",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-15",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-15",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-15",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-15",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-16",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-16",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-16",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-16",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-16",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-16",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-16",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-16",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-16",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-17",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-17",
+        "score": 13.508942527651401
+      },
+      {
+        "date": "2026-12-17",
+        "score": 10.40996402657334
+      },
+      {
+        "date": "2026-12-17",
+        "score": 10.40996402657334
+      },
+      {
+        "date": "2026-12-17",
+        "score": 9.393099358795782
+      },
+      {
+        "date": "2026-12-17",
+        "score": 9.393099358795782
+      },
+      {
+        "date": "2026-12-17",
+        "score": 9.393099358795782
+      },
+      {
+        "date": "2026-12-17",
+        "score": 9.393099358795782
+      },
+      {
+        "date": "2026-12-17",
+        "score": 9.393099358795782
+      },
+      {
+        "date": "2026-12-17",
+        "score": 9.393099358795782
+      }
+    ],
     "relations": []
   },
   {
     "player": "Justin",
     "stats": {
       "player": "Justin",
-      "matches": 47,
-      "mu": 17.44309340919985,
-      "sigma": 1.8758967038707834,
-      "score": 11.8154032975875,
+      "matches": 49,
+      "mu": 17.429379337434774,
+      "sigma": 1.825537800401627,
+      "score": 11.952765936229893,
       "first_match": "2026-11-02",
       "last_match": "2026-12-17",
       "days_since_last_match": 0,
-      "winrate_all_time": 0.3617021276595745,
-      "winrate_last_30_days": 0.4117647058823529,
-      "worst_enemy": "BenjaminC (11/13 84.6%)",
+      "winrate_all_time": 0.3673469387755102,
+      "winrate_last_30_days": 0.4166666666666667,
+      "worst_enemy": "Julia (5/6 83.3%)",
       "best_teammate": "BenjaminC (7/10 70.0%)",
       "longest_win_streak": 3,
       "longest_loss_streak": 6,
-      "highest_trueskill_score": 11.8154032975875,
+      "highest_trueskill_score": 11.952765936229893,
       "ranking_eligible": true,
       "rank": 23.0
     },
@@ -122922,9 +125226,42 @@
       {
         "date": "2026-12-17",
         "score": 11.8154032975875
+      },
+      {
+        "date": "2026-12-17",
+        "score": 11.8154032975875
+      },
+      {
+        "date": "2026-12-17",
+        "score": 11.8154032975875
+      },
+      {
+        "date": "2026-12-17",
+        "score": 11.572237314762866
+      },
+      {
+        "date": "2026-12-17",
+        "score": 11.572237314762866
+      },
+      {
+        "date": "2026-12-17",
+        "score": 11.952765936229893
+      },
+      {
+        "date": "2026-12-17",
+        "score": 11.952765936229893
       }
     ],
     "relations": [
+      {
+        "player": "Justin",
+        "other": "ThéoM",
+        "type": "teammate",
+        "matches": 5,
+        "wins": 2,
+        "losses": 3,
+        "winrate": 40.0
+      },
       {
         "player": "Justin",
         "other": "ThéoM",
@@ -122947,10 +125284,19 @@
         "player": "Justin",
         "other": "BenjaminC",
         "type": "opponent",
-        "matches": 13,
-        "wins": 2,
+        "matches": 14,
+        "wins": 3,
         "losses": 11,
-        "winrate": 15.4
+        "winrate": 21.4
+      },
+      {
+        "player": "Justin",
+        "other": "EmmanuelP",
+        "type": "opponent",
+        "matches": 5,
+        "wins": 4,
+        "losses": 1,
+        "winrate": 80.0
       },
       {
         "player": "Justin",
@@ -123014,6 +125360,15 @@
         "wins": 3,
         "losses": 2,
         "winrate": 60.0
+      },
+      {
+        "player": "Justin",
+        "other": "BenjaminZ",
+        "type": "opponent",
+        "matches": 6,
+        "wins": 3,
+        "losses": 3,
+        "winrate": 50.0
       },
       {
         "player": "Justin",

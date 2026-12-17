@@ -571,12 +571,12 @@
         "gain": 6.28
       },
       {
-        "player": "ThéoM",
-        "gain": 2.64
+        "player": "JulieB",
+        "gain": 3.15
       },
       {
-        "player": "Lilou",
-        "gain": 0.8
+        "player": "ThéoM",
+        "gain": 1.49
       }
     ],
     "ranking_climbers": [
@@ -741,12 +741,12 @@
         "gain": 5.86
       },
       {
-        "player": "EmmanuelP",
-        "gain": 3.78
+        "player": "JulieB",
+        "gain": 4.09
       },
       {
-        "player": "JulieB",
-        "gain": 3.57
+        "player": "EmmanuelP",
+        "gain": 3.78
       }
     ],
     "ranking_climbers": [
@@ -827,16 +827,16 @@
     ],
     "best_trueskill_gain": [
       {
+        "player": "ThéoM",
+        "gain": 4.63
+      },
+      {
         "player": "Loïc",
-        "gain": 4.06
+        "gain": 3.64
       },
       {
         "player": "JulieB",
-        "gain": 3.86
-      },
-      {
-        "player": "ThéoM",
-        "gain": 3.66
+        "gain": 3.33
       }
     ],
     "ranking_climbers": [
@@ -1104,12 +1104,12 @@
         "gain": 2.33
       },
       {
-        "player": "JulieB",
-        "gain": 0.88
+        "player": "EmmanuelP",
+        "gain": 1.25
       },
       {
-        "player": "EmmanuelP",
-        "gain": 0.79
+        "player": "JulieB",
+        "gain": 0.8
       }
     ],
     "ranking_climbers": [
@@ -1186,7 +1186,7 @@
     "best_trueskill_gain": [
       {
         "player": "JulieB",
-        "gain": 1.59
+        "gain": 1.67
       },
       {
         "player": "Roland",
@@ -1365,7 +1365,7 @@
       },
       {
         "player": "EmmanuelP",
-        "gain": 1.39
+        "gain": 0.87
       },
       {
         "player": "LaureS",
@@ -1706,7 +1706,7 @@
     "best_trueskill_gain": [
       {
         "player": "ThéoM",
-        "gain": 2.39
+        "gain": 1.79
       },
       {
         "player": "PhilippeA",
@@ -2151,7 +2151,7 @@
       },
       {
         "player": "ThéoM",
-        "gain": 0.58
+        "gain": 0.47
       }
     ],
     "ranking_climbers": [
@@ -2232,16 +2232,16 @@
     ],
     "best_trueskill_gain": [
       {
+        "player": "Marguerite",
+        "gain": 8.91
+      },
+      {
         "player": "ThéoM",
         "gain": 1.25
       },
       {
         "player": "Joris",
         "gain": 1.24
-      },
-      {
-        "player": "NathV",
-        "gain": 0.6
       }
     ],
     "ranking_climbers": [
@@ -2326,16 +2326,16 @@
     ],
     "best_trueskill_gain": [
       {
-        "player": "Marguerite",
-        "gain": 8.92
-      },
-      {
         "player": "ThéoM",
         "gain": 0.71
       },
       {
         "player": "Joris",
         "gain": 0.66
+      },
+      {
+        "player": "Vadim",
+        "gain": 0.52
       }
     ],
     "ranking_climbers": [
@@ -2413,8 +2413,8 @@
         "gain": 4.94
       },
       {
-        "player": "ManonV",
-        "gain": 0.6
+        "player": "Lilou",
+        "gain": 0.57
       }
     ],
     "ranking_climbers": [
@@ -2498,8 +2498,8 @@
         "gain": 1.07
       },
       {
-        "player": "BenjaminC",
-        "gain": 0.91
+        "player": "Joris",
+        "gain": 0.78
       }
     ],
     "ranking_climbers": [
@@ -2580,11 +2580,11 @@
       },
       {
         "player": "Julia",
-        "gain": 0.93
+        "gain": 1.1
       },
       {
         "player": "Vadim",
-        "gain": 0.76
+        "gain": 0.92
       }
     ],
     "ranking_climbers": [
@@ -2666,15 +2666,15 @@
     "best_trueskill_gain": [
       {
         "player": "BenjaminZ",
-        "gain": 0.96
+        "gain": 1.08
       },
       {
-        "player": "EmmanuelP",
-        "gain": 0.84
+        "player": "BenjaminC",
+        "gain": 1.02
       },
       {
         "player": "Lilou",
-        "gain": 0.81
+        "gain": 0.92
       }
     ],
     "ranking_climbers": [
@@ -2836,7 +2836,7 @@
     "best_trueskill_gain": [
       {
         "player": "Justin",
-        "gain": 4.29
+        "gain": 4.33
       },
       {
         "player": "Moana",
@@ -2844,7 +2844,7 @@
       },
       {
         "player": "BenjaminC",
-        "gain": 0.88
+        "gain": 0.98
       }
     ],
     "ranking_climbers": [
@@ -2921,15 +2921,15 @@
     "best_trueskill_gain": [
       {
         "player": "BenjaminC",
-        "gain": 0.98
+        "gain": 0.53
       },
       {
         "player": "PabloR",
         "gain": 0.37
       },
       {
-        "player": "Lilou",
-        "gain": 0.19
+        "player": "EmmanuelP",
+        "gain": 0.3
       }
     ],
     "ranking_climbers": [
@@ -3009,12 +3009,12 @@
         "gain": 0.56
       },
       {
-        "player": "ManonV",
-        "gain": 0.52
+        "player": "PabloR",
+        "gain": 0.42
       },
       {
-        "player": "PabloR",
-        "gain": 0.46
+        "player": "Armelle",
+        "gain": 0.25
       }
     ],
     "ranking_climbers": [
@@ -3078,16 +3078,16 @@
     ],
     "best_trueskill_gain": [
       {
-        "player": "PabloR",
-        "gain": 0.97
-      },
-      {
         "player": "Justin",
-        "gain": 0.92
+        "gain": 1.1
       },
       {
-        "player": "Joris",
-        "gain": 0.56
+        "player": "PabloR",
+        "gain": 1.01
+      },
+      {
+        "player": "ThéoM",
+        "gain": 0.61
       }
     ],
     "ranking_climbers": [

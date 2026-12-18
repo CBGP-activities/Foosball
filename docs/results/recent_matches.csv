@@ -1,10 +1,4 @@
 date,team_red,team_blue,winner
-2026-12-17,"['Moana', 'BenjaminZ']","['BenjaminC', 'Joris']",blue
-2026-12-17,"['ThéoM', 'PabloR']","['Lilou', 'Justin']",red
-2026-12-17,"['BenjaminZ', 'AnnaL']","['Jules', 'Moana']",blue
-2026-12-17,"['Lilou', 'Justin']","['PabloR', 'EmmanuelP']",red
-2026-12-17,"['ThéoM', 'AnnaL']","['BenjaminC', 'Joris']",blue
-2026-12-17,"['Rémi', 'Lilou']","['ThéoM', 'Julia']",red
 2026-12-17,"['ThéoM', 'Justin']","['EmmanuelP', 'BenjaminZ']",blue
 2026-12-17,"['Rémi', 'Lilou']","['ThéoM', 'BenjaminC']",blue
 2026-12-17,"['Rémi', 'Justin']","['BenjaminC', 'BenjaminZ']",red
@@ -19,3 +13,9 @@ date,team_red,team_blue,winner
 2026-12-18,"['ThéoM', 'Lilou']","['Paul', 'Moana']",red
 2026-12-18,"['PabloR', 'Moana']","['Justin', 'Lilou']",blue
 2026-12-18,"['ThéoM', 'Moana']","['Lilou', 'Justin']",blue
+2026-12-17,"['BenjaminZ', 'Rémi']","['BenjaminC', 'Lilou']",red
+2026-12-17,"['Rémi', 'Lilou']","['BenjaminC', 'BenjaminZ']",blue
+2026-12-18,"['Jules', 'Roland']","['Lilou', 'ThéoM']",red
+2026-12-18,"['Lilou', 'BenjaminC']","['Jules', 'Roland']",red
+2026-12-18,"['BenjaminC', 'Paul']","['Justin', 'ThéoM']",red
+2026-12-18,"['Paul', 'Justin']","['BenjaminC', 'ThéoM']",blue
